@@ -1,0 +1,55 @@
+{
+  "tarih": "2026-12-07T18:08:51.239289",
+  "genisl": {
+    "yukselenler": 1,
+    "dusenler": 60,
+    "breadth_skoru": 1.6,
+    "adl_oran": 0.02,
+    "rsi_asiri_yuksel_sayi": 0,
+    "rsi_asiri_dusuk_sayi": 33,
+    "ust_20_gun_sayi": 0,
+    "agir_hisse_tasiyor": false,
+    "risk_katki": 20
+  },
+  "yabanci": {
+    "veri_var": true,
+    "net_pozisyon": null,
+    "trend": "NÖTR",
+    "risk_katki": 5,
+    "kaynak": "yfinance proxy (USDTRY + XU100)",
+    "usd_degisim_10g": 0.79,
+    "bist_degisim_10g": -2.49,
+    "usdtry_bist_kor": null
+  },
+  "makro": {
+    "risk_katki": 25,
+    "gorunum": "RİSKLİ",
+    "usdtry": 50.99689865112305,
+    "usdtry_aylik_pct": 1.56,
+    "tur_etf_degisim": -11.29,
+    "altin_degisim": 3.43,
+    "vix": 24.6
+  },
+  "rejim": {
+    "rejim": "🟡 DÜZELTME RİSKİ YÜKSEK",
+    "risk_skoru": 53,
+    "tavsiye": "Nakit oranını artır (%25+). Yeni alımları küçük tut.",
+    "endeks": {
+      "son": 10692.3701171875,
+      "ort20": 11232,
+      "ort50": 11542,
+      "rsi": 26.6,
+      "macd_histo": -6.0,
+      "ay1_pct": -8.3,
+      "ay3_pct": -24.9,
+      "ay6_pct": -27.4,
+      "bb_pozisyon": 16.5,
+      "ust_band": 12036,
+      "alt_band": 10428
+    },
+    "yorum": "LLM hatası: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+  },
+  "risk_skoru": 53,
+  "rejim_adi": "🟡 DÜZELTME RİSKİ YÜKSEK",
+  "tavsiye": "Nakit oranını artır (%25+). Yeni alımları küçük tut."
+}
