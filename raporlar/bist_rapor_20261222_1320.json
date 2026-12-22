@@ -1,0 +1,5506 @@
+{
+  "tarih": "2026-12-22T13:20:50.723852",
+  "versiyon": "4.1",
+  "bist_ozet": "BIST100 Özet (100 hisse tarandı):\n- Pozitif 3Ay: 10/100 (%10)\n- Ort 3Ay getiri: %-28.2\n- Manipülasyon şüphesi: 0\n- Balon şüphesi: 0\n- Derin analize: 35",
+  "kural_motoru": [
+    {
+      "ticker": "AGHOL",
+      "teknik_puan": 79.0,
+      "temel_puan": 55.0,
+      "toplam_puan": 69.4,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 42.16,
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:42 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:41.62 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ Stoch:12 aşırı satım",
+        "✅ RSI pozitif ıraksama",
+        "✅ MACD pozitif ıraksama",
+        "✅✅ Çoklu pozitif ıraksama — güçlü dip onayı",
+        "❌ OBV: para çıkışı var",
+        "✅ BB%:0.07 alt band (alım bölgesi)",
+        "✅ F/K:14.4 makul",
+        "❌ D/E:45.00 yüksek borç",
+        "✅ FCF:6,279M pozitif",
+        "❌ Sharpe:-2.62 negatif"
+      ]
+    },
+    {
+      "ticker": "ALARK",
+      "teknik_puan": 82.0,
+      "temel_puan": 57.0,
+      "toplam_puan": 70.8,
+      "golden_cross": "SMA20_USTUNDE",
+      "adx": 10.06,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ICINDE",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "⚠️ ADX:10 zayıf/yok trend",
+        "⚠️ Ichimoku: bulut içinde (kararsız)",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:45.38 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ OBV: para girişi var",
+        "✅ F/K:6.9 değer hissesi",
+        "❌ D/E:39.41 yüksek borç",
+        "❌ FCF negatif",
+        "✅ YoY büyüme:732.7%",
+        "❌ Sharpe:-0.69 negatif"
+      ]
+    },
+    {
+      "ticker": "DOHOL",
+      "teknik_puan": 46.0,
+      "temel_puan": 65.0,
+      "toplam_puan": 53.6,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 47.03,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ICINDE",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:47 güçlü trend",
+        "⚠️ Ichimoku: bulut içinde (kararsız)",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ MACD: sinyal üstünde",
+        "⚠️ Stoch:95 aşırı alım",
+        "❌ OBV negatif ıraksama (tepe sinyali)",
+        "❌ OBV: para çıkışı var",
+        "⚠️ BB%:0.93 üst band (satım bölgesi)",
+        "✅ F/K:5.9 değer hissesi",
+        "❌ D/E:38.68 yüksek borç",
+        "✅ FCF:1,757M pozitif",
+        "❌ Sharpe:-1.78 negatif"
+      ]
+    },
+    {
+      "ticker": "KCHOL",
+      "teknik_puan": 99.0,
+      "temel_puan": 78.0,
+      "toplam_puan": 89.6,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 46.16,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:46 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:28.72 aşırı satım (dip fırsatı)",
+        "✅ MACD: sinyal üstünde",
+        "✅ Stoch:4 aşırı satım",
+        "✅ MACD pozitif ıraksama",
+        "✅ OBV pozitif ıraksama",
+        "✅✅ Çoklu pozitif ıraksama — güçlü dip onayı",
+        "✅ OBV: para girişi var",
+        "✅ F/K:7.1 değer hissesi",
+        "✅ ROE:10.2% iyi karlılık",
+        "❌ D/E:120.02 yüksek borç",
+        "✅ FCF:55,053M pozitif",
+        "✅ YoY büyüme:15.3%",
+        "❌ Sharpe:-1.80 negatif"
+      ]
+    },
+    {
+      "ticker": "SAHOL",
+      "teknik_puan": 43.0,
+      "temel_puan": 57.0,
+      "toplam_puan": 49.3,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 31.45,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:31 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:33.46 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "❌ OBV negatif ıraksama (tepe sinyali)",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:5.8 değer hissesi",
+        "❌ Gelir düşüyor:-13.5%",
+        "❌ Sharpe:-3.17 negatif"
+      ]
+    },
+    {
+      "ticker": "ARCLK",
+      "teknik_puan": 66.0,
+      "temel_puan": 4.0,
+      "toplam_puan": 41.2,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 32.1,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:32 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:10.38 aşırı satım (dip fırsatı)",
+        "✅ MACD: sinyal üstünde",
+        "✅ Stoch:2 aşırı satım",
+        "✅ MACD pozitif ıraksama",
+        "❌ Mum: THREE_BLACK_CROWS(GUCLU_SAT)",
+        "❌ OBV: para çıkışı var",
+        "✅ BB%:0.04 alt band (alım bölgesi)",
+        "❌ ROE:-7.4% zararda",
+        "❌ D/E:379.32 yüksek borç",
+        "❌ FCF negatif",
+        "❌ Gelir düşüyor:-13.9%",
+        "❌ Sharpe:-5.75 negatif"
+      ]
+    },
+    {
+      "ticker": "ASELS",
+      "teknik_puan": 81.0,
+      "temel_puan": 45.0,
+      "toplam_puan": 70.2,
+      "golden_cross": "GOLDEN_CROSS(20/50)",
+      "adx": 26.91,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "THREE_WHITE_SOLDIERS(GUCLU_AL)"
+      ],
+      "ichimoku_durum": "BULUT_ICINDE",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:27 güçlü trend",
+        "⚠️ Ichimoku: bulut içinde (kararsız)",
+        "✅ Tenkan > Kijun (kısa vade pozitif)",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ MACD: sinyal üstünde",
+        "⚠️ Stoch:88 aşırı alım",
+        "✅ Mum: THREE_WHITE_SOLDIERS(GUCLU_AL)",
+        "✅ OBV: para girişi var",
+        "✅ ROE:15.6% iyi karlılık",
+        "❌ D/E:25.59 yüksek borç",
+        "❌ FCF negatif",
+        "✅ YoY büyüme:35.1%",
+        "❌ Sharpe:-1.00 negatif"
+      ]
+    },
+    {
+      "ticker": "PETKM",
+      "teknik_puan": 90.0,
+      "temel_puan": 35.0,
+      "toplam_puan": 79.0,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 21.92,
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "⚠️ ADX:22 zayıf/yok trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:33.67 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ RSI pozitif ıraksama",
+        "✅ MACD pozitif ıraksama",
+        "✅ OBV pozitif ıraksama",
+        "✅✅ Çoklu pozitif ıraksama — güçlü dip onayı",
+        "✅ OBV: para girişi var",
+        "❌ ROE:-0.3% zararda",
+        "❌ D/E:74.77 yüksek borç",
+        "✅ FCF:6,175M pozitif",
+        "✅ YoY büyüme:11.0%",
+        "❌ Sharpe:-1.89 negatif"
+      ]
+    },
+    {
+      "ticker": "PGSUS",
+      "teknik_puan": 96.0,
+      "temel_puan": 25.0,
+      "toplam_puan": 67.6,
+      "golden_cross": "SMA20_USTUNDE",
+      "adx": 34.25,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_USTU",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:34 güçlü trend",
+        "✅ Ichimoku: bulut üstünde (YUKARI)",
+        "✅ Tenkan > Kijun (kısa vade pozitif)",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ MACD: sinyal üstünde",
+        "✅ OBV: para girişi var",
+        "❌ F/K:488.2 pahalı",
+        "❌ ROE:-0.7% zararda",
+        "❌ D/E:214.68 yüksek borç",
+        "✅ FCF:33,616M pozitif",
+        "✅ YoY büyüme:37.7%",
+        "❌ Sharpe:-1.59 negatif"
+      ]
+    },
+    {
+      "ticker": "TAVHL",
+      "teknik_puan": 27.0,
+      "temel_puan": 50.0,
+      "toplam_puan": 36.2,
+      "golden_cross": "SMA20_USTUNDE",
+      "adx": 12.81,
+      "rsi_iraksama": "NEG_IRAKSAMA",
+      "macd_iraksama": "NEG_IRAKSAMA",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "⚠️ ADX:13 zayıf/yok trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:33.33 alım fırsatı bölgesi",
+        "❌ MACD: sinyal altında",
+        "✅ Stoch:11 aşırı satım",
+        "❌ RSI negatif ıraksama (tepe sinyali)",
+        "❌ MACD negatif ıraksama (tepe sinyali)",
+        "❌ OBV negatif ıraksama (tepe sinyali)",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:13.0 makul",
+        "✅ ROE:10.5% iyi karlılık",
+        "❌ D/E:131.18 yüksek borç",
+        "❌ FCF negatif",
+        "✅ YoY büyüme:21.2%",
+        "❌ Sharpe:-1.08 negatif"
+      ]
+    },
+    {
+      "ticker": "THYAO",
+      "teknik_puan": 92.0,
+      "temel_puan": 58.0,
+      "toplam_puan": 78.4,
+      "golden_cross": "SMA20_USTUNDE",
+      "adx": 29.01,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "NEG_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "EVENING_STAR(SAT)"
+      ],
+      "ichimoku_durum": "BULUT_USTU",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:29 güçlü trend",
+        "✅ Ichimoku: bulut üstünde (YUKARI)",
+        "✅ Tenkan > Kijun (kısa vade pozitif)",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:61.51 momentum pozitif",
+        "✅ MACD: sinyal üstünde",
+        "❌ MACD negatif ıraksama (tepe sinyali)",
+        "❌ Mum: EVENING_STAR(SAT)",
+        "✅ OBV: para girişi var",
+        "✅ ROE:11.9% iyi karlılık",
+        "❌ D/E:88.78 yüksek borç",
+        "✅ FCF:353M pozitif",
+        "✅ YoY büyüme:19.3%",
+        "❌ Sharpe:-0.91 negatif"
+      ]
+    },
+    {
+      "ticker": "TCELL",
+      "teknik_puan": 83.0,
+      "temel_puan": 65.0,
+      "toplam_puan": 75.8,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 56.35,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:56 çok güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:42.91 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ OBV pozitif ıraksama",
+        "✅ OBV: para girişi var",
+        "✅ F/K:8.0 değer hissesi",
+        "❌ D/E:67.88 yüksek borç",
+        "✅ FCF:9,554M pozitif",
+        "❌ Sharpe:-2.91 negatif"
+      ]
+    },
+    {
+      "ticker": "BIMAS",
+      "teknik_puan": 87.0,
+      "temel_puan": 63.0,
+      "toplam_puan": 77.4,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 40.09,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ICINDE",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:40 güçlü trend",
+        "⚠️ Ichimoku: bulut içinde (kararsız)",
+        "✅ Tenkan > Kijun (kısa vade pozitif)",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:62.14 momentum pozitif",
+        "✅ MACD: sinyal üstünde",
+        "✅ OBV: para girişi var",
+        "✅ F/K:13.9 makul",
+        "✅ ROE:16.1% iyi karlılık",
+        "❌ D/E:30.84 yüksek borç",
+        "✅ FCF:21,581M pozitif",
+        "❌ Sharpe:-0.93 negatif"
+      ]
+    },
+    {
+      "ticker": "MGROS",
+      "teknik_puan": 74.0,
+      "temel_puan": 55.0,
+      "toplam_puan": 66.4,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 34.82,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:35 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:42.18 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ OBV: para girişi var",
+        "✅ F/K:12.8 makul",
+        "❌ D/E:38.85 yüksek borç",
+        "✅ FCF:4,228M pozitif",
+        "❌ Sharpe:-3.90 negatif"
+      ]
+    },
+    {
+      "ticker": "EKGYO",
+      "teknik_puan": 49.0,
+      "temel_puan": 4.0,
+      "toplam_puan": 40.0,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 68.48,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "EVENING_STAR(SAT)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:68 çok güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:28.28 aşırı satım (dip fırsatı)",
+        "✅ MACD: sinyal üstünde",
+        "❌ Mum: EVENING_STAR(SAT)",
+        "❌ OBV: para çıkışı var",
+        "❌ ROE:-3.1% zararda",
+        "❌ D/E:71.09 yüksek borç",
+        "❌ FCF negatif",
+        "❌ Gelir düşüyor:-6.0%",
+        "❌ Sharpe:-2.61 negatif"
+      ]
+    },
+    {
+      "ticker": "ENKAI",
+      "teknik_puan": 65.0,
+      "temel_puan": 57.0,
+      "toplam_puan": 63.4,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 12.6,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "BEARISH_ENGULFING(SAT)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "⚠️ ADX:13 zayıf/yok trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:41.41 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "❌ Mum: BEARISH_ENGULFING(SAT)",
+        "✅ OBV: para girişi var",
+        "✅ F/K:15.0 makul",
+        "✅ FCF:289M pozitif",
+        "❌ Gelir düşüyor:-14.1%",
+        "❌ Sharpe:-2.17 negatif"
+      ]
+    },
+    {
+      "ticker": "TKFEN",
+      "teknik_puan": 50.0,
+      "temel_puan": 27.0,
+      "toplam_puan": 45.4,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 18.75,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "⚠️ ADX:19 zayıf/yok trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:31.32 alım fırsatı bölgesi",
+        "❌ MACD: sinyal altında",
+        "✅ Stoch:13 aşırı satım",
+        "✅ MACD pozitif ıraksama",
+        "❌ Mum: THREE_BLACK_CROWS(GUCLU_SAT)",
+        "❌ OBV: para çıkışı var",
+        "✅ BB%:-0.02 alt band (alım bölgesi)",
+        "❌ ROE:-4.9% zararda",
+        "❌ D/E:44.09 yüksek borç",
+        "✅ FCF:123M pozitif",
+        "❌ Gelir düşüyor:-20.4%"
+      ]
+    },
+    {
+      "ticker": "SISE",
+      "teknik_puan": 56.0,
+      "temel_puan": 39.0,
+      "toplam_puan": 49.2,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 42.63,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:43 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:39.59 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "❌ OBV negatif ıraksama (tepe sinyali)",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:8.8 değer hissesi",
+        "❌ D/E:60.37 yüksek borç",
+        "❌ FCF negatif",
+        "❌ Gelir düşüyor:-5.3%",
+        "❌ Sharpe:-3.00 negatif"
+      ]
+    },
+    {
+      "ticker": "EREGL",
+      "teknik_puan": 35.0,
+      "temel_puan": 55.0,
+      "toplam_puan": 39.0,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 20.57,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlar": [
+        "DOJI(KARARSIZ)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "⚠️ ADX:21 zayıf/yok trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:51.42 momentum pozitif",
+        "✅ MACD: sinyal üstünde",
+        "❌ OBV negatif ıraksama (tepe sinyali)",
+        "⚠️ Mum: DOJI(KARARSIZ)",
+        "❌ OBV: para çıkışı var",
+        "❌ D/E:46.86 yüksek borç",
+        "✅ FCF:845M pozitif",
+        "✅ YoY büyüme:34.6%",
+        "❌ Sharpe:-2.09 negatif"
+      ]
+    },
+    {
+      "ticker": "ISMEN",
+      "teknik_puan": 94.0,
+      "temel_puan": 68.0,
+      "toplam_puan": 82.3,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 33.81,
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:34 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:47.23 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ RSI pozitif ıraksama",
+        "✅ MACD pozitif ıraksama",
+        "✅ OBV pozitif ıraksama",
+        "✅✅ Çoklu pozitif ıraksama — güçlü dip onayı",
+        "✅ OBV: para girişi var",
+        "✅ F/K:5.0 değer hissesi",
+        "✅ ROE:15.4% iyi karlılık",
+        "❌ D/E:90.74 yüksek borç",
+        "✅ YoY büyüme:19.9%",
+        "❌ Sharpe:-3.43 negatif"
+      ]
+    },
+    {
+      "ticker": "GESAN",
+      "teknik_puan": 57.0,
+      "temel_puan": 52.0,
+      "toplam_puan": 55.0,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 56.97,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:57 çok güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:16.83 aşırı satım (dip fırsatı)",
+        "❌ MACD: sinyal altında",
+        "✅ Stoch:1 aşırı satım",
+        "✅ MACD pozitif ıraksama",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:9.7 değer hissesi",
+        "❌ D/E:32.59 yüksek borç",
+        "❌ FCF negatif",
+        "✅ YoY büyüme:15.5%",
+        "❌ Sharpe:-3.58 negatif"
+      ]
+    },
+    {
+      "ticker": "AKBNK",
+      "teknik_puan": 66.0,
+      "temel_puan": 85.0,
+      "toplam_puan": 75.5,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 48.32,
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:48 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:37.19 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ RSI pozitif ıraksama",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:4.7 değer hissesi",
+        "✅ ROE:21.1% yüksek karlılık",
+        "✅ YoY büyüme:19.5%",
+        "❌ Sharpe:-2.89 negatif"
+      ]
+    },
+    {
+      "ticker": "GARAN",
+      "teknik_puan": 41.0,
+      "temel_puan": 85.0,
+      "toplam_puan": 63.0,
+      "golden_cross": "SMA20_USTUNDE",
+      "adx": 28.57,
+      "rsi_iraksama": "NEG_IRAKSAMA",
+      "macd_iraksama": "NEG_IRAKSAMA",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlar": [
+        "BEARISH_ENGULFING(SAT)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:29 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:41.14 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "❌ RSI negatif ıraksama (tepe sinyali)",
+        "❌ MACD negatif ıraksama (tepe sinyali)",
+        "❌ OBV negatif ıraksama (tepe sinyali)",
+        "❌ Mum: BEARISH_ENGULFING(SAT)",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:4.8 değer hissesi",
+        "✅ ROE:26.7% yüksek karlılık",
+        "✅ YoY büyüme:21.7%",
+        "❌ Sharpe:-1.29 negatif"
+      ]
+    },
+    {
+      "ticker": "TRENJ",
+      "teknik_puan": 59.0,
+      "temel_puan": 80.0,
+      "toplam_puan": 63.2,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 27.51,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:28 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:37.06 alım fırsatı bölgesi",
+        "❌ MACD: sinyal altında",
+        "✅ Stoch:8 aşırı satım",
+        "✅ OBV: para girişi var",
+        "✅ F/K:9.5 değer hissesi",
+        "✅ FCF:1,131M pozitif",
+        "✅ YoY büyüme:18.8%",
+        "❌ Sharpe:-1.59 negatif"
+      ]
+    },
+    {
+      "ticker": "GRSEL",
+      "teknik_puan": 89.0,
+      "temel_puan": 62.0,
+      "toplam_puan": 78.2,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 40.51,
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlar": [
+        "DOJI(KARARSIZ)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:41 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:31.83 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ RSI pozitif ıraksama",
+        "✅ OBV pozitif ıraksama",
+        "✅✅ Çoklu pozitif ıraksama — güçlü dip onayı",
+        "⚠️ Mum: DOJI(KARARSIZ)",
+        "✅ OBV: para girişi var",
+        "✅ F/K:10.9 değer hissesi",
+        "✅ ROE:23.9% yüksek karlılık",
+        "❌ D/E:4.35 yüksek borç",
+        "❌ FCF negatif",
+        "❌ Sharpe:-2.58 negatif"
+      ]
+    },
+    {
+      "ticker": "AEFES",
+      "teknik_puan": 56.0,
+      "temel_puan": 57.0,
+      "toplam_puan": 56.4,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 33.98,
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:34 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:34.63 alım fırsatı bölgesi",
+        "❌ MACD: sinyal altında",
+        "✅ RSI pozitif ıraksama",
+        "✅ MACD pozitif ıraksama",
+        "✅✅ Çoklu pozitif ıraksama — güçlü dip onayı",
+        "❌ Mum: THREE_BLACK_CROWS(GUCLU_SAT)",
+        "❌ OBV: para çıkışı var",
+        "✅ BB%:-0.18 alt band (alım bölgesi)",
+        "✅ F/K:8.9 değer hissesi",
+        "❌ D/E:36.43 yüksek borç",
+        "✅ FCF:16,612M pozitif",
+        "❌ Gelir düşüyor:-0.6%",
+        "❌ Sharpe:-3.13 negatif"
+      ]
+    },
+    {
+      "ticker": "HALKB",
+      "teknik_puan": 87.0,
+      "temel_puan": 83.0,
+      "toplam_puan": 85.0,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 46.88,
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlar": [
+        "BULLISH_ENGULFING(AL)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:47 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:43.39 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ RSI pozitif ıraksama",
+        "✅ MACD pozitif ıraksama",
+        "✅ OBV pozitif ıraksama",
+        "✅✅ Çoklu pozitif ıraksama — güçlü dip onayı",
+        "✅ Mum: BULLISH_ENGULFING(AL)",
+        "✅ OBV: para girişi var",
+        "✅ F/K:8.0 değer hissesi",
+        "✅ ROE:15.3% iyi karlılık",
+        "✅ YoY büyüme:68.1%",
+        "❌ Sharpe:-1.38 negatif"
+      ]
+    },
+    {
+      "ticker": "BRYAT",
+      "teknik_puan": 74.0,
+      "temel_puan": 83.0,
+      "toplam_puan": 77.6,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 27.49,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:27 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Tenkan > Kijun (kısa vade pozitif)",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:43.36 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "❌ Mum: THREE_BLACK_CROWS(GUCLU_SAT)",
+        "✅ OBV: para girişi var",
+        "✅ F/K:6.9 değer hissesi",
+        "✅ ROE:12.7% iyi karlılık",
+        "✅ FCF:3,627M pozitif",
+        "❌ Sharpe:-3.47 negatif"
+      ]
+    },
+    {
+      "ticker": "TUPRS",
+      "teknik_puan": 69.0,
+      "temel_puan": 95.0,
+      "toplam_puan": 74.2,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 9.93,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "⚠️ ADX:10 zayıf/yok trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Tenkan > Kijun (kısa vade pozitif)",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:49.41 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "⚠️ Stoch:92 aşırı alım",
+        "✅ OBV: para girişi var",
+        "✅ F/K:5.2 değer hissesi",
+        "✅ ROE:28.1% yüksek karlılık",
+        "❌ D/E:9.77 yüksek borç",
+        "✅ FCF:135,143M pozitif",
+        "✅ YoY büyüme:65.7%"
+      ]
+    },
+    {
+      "ticker": "OYAKC",
+      "teknik_puan": 71.0,
+      "temel_puan": 29.0,
+      "toplam_puan": 54.2,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 33.26,
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:33 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:39.07 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ RSI pozitif ıraksama",
+        "✅ MACD pozitif ıraksama",
+        "✅✅ Çoklu pozitif ıraksama — güçlü dip onayı",
+        "❌ Mum: THREE_BLACK_CROWS(GUCLU_SAT)",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:12.1 makul",
+        "❌ D/E:2.18 yüksek borç",
+        "❌ FCF negatif",
+        "❌ Gelir düşüyor:-11.1%",
+        "❌ Sharpe:-2.23 negatif"
+      ]
+    },
+    {
+      "ticker": "KRDMD",
+      "teknik_puan": 69.0,
+      "temel_puan": 65.0,
+      "toplam_puan": 68.2,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 29.78,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:30 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:34.28 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ Stoch:16 aşırı satım",
+        "✅ OBV: para girişi var",
+        "✅ F/K:6.7 değer hissesi",
+        "❌ D/E:4.34 yüksek borç",
+        "✅ FCF:7,013M pozitif",
+        "❌ Sharpe:-1.43 negatif"
+      ]
+    },
+    {
+      "ticker": "GRTHO",
+      "teknik_puan": 70.0,
+      "temel_puan": 29.0,
+      "toplam_puan": 53.6,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 24.39,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "⚠️ ADX:24 zayıf/yok trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:30.92 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ Stoch:8 aşırı satım",
+        "✅ MACD pozitif ıraksama",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:13.5 makul",
+        "❌ D/E:8.42 yüksek borç",
+        "❌ FCF negatif",
+        "❌ Gelir düşüyor:-18.4%",
+        "❌ Sharpe:-3.57 negatif"
+      ]
+    },
+    {
+      "ticker": "YEOTK",
+      "teknik_puan": 51.0,
+      "temel_puan": 67.0,
+      "toplam_puan": 54.2,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 30.9,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "YUKARI",
+      "aciklamalar": [
+        "✅ ADX:31 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "✅ Parabolic SAR: yükseliş",
+        "✅ RSI:34.22 alım fırsatı bölgesi",
+        "❌ MACD: sinyal altında",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:8.3 değer hissesi",
+        "✅ ROE:46.4% yüksek karlılık",
+        "❌ D/E:104.63 yüksek borç",
+        "❌ FCF negatif",
+        "✅ YoY büyüme:17.7%",
+        "❌ Sharpe:-2.22 negatif"
+      ]
+    },
+    {
+      "ticker": "CCOLA",
+      "teknik_puan": 50.0,
+      "temel_puan": 73.0,
+      "toplam_puan": 59.2,
+      "golden_cross": "SMA20_USTUNDE",
+      "adx": 19.15,
+      "rsi_iraksama": "NEG_IRAKSAMA",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "⚠️ ADX:19 zayıf/yok trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:34.21 alım fırsatı bölgesi",
+        "❌ MACD: sinyal altında",
+        "✅ Stoch:6 aşırı satım",
+        "❌ RSI negatif ıraksama (tepe sinyali)",
+        "✅ OBV: para girişi var",
+        "✅ F/K:9.5 değer hissesi",
+        "✅ ROE:18.3% iyi karlılık",
+        "❌ D/E:45.10 yüksek borç",
+        "✅ FCF:15,137M pozitif",
+        "❌ Sharpe:-1.01 negatif"
+      ]
+    },
+    {
+      "ticker": "GUBRF",
+      "teknik_puan": 61.0,
+      "temel_puan": 60.0,
+      "toplam_puan": 60.8,
+      "golden_cross": "SMA20_ALTINDA",
+      "adx": 26.83,
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlar": [],
+      "ichimoku_durum": "BULUT_ALTI",
+      "sar_yon": "ASAGI",
+      "aciklamalar": [
+        "✅ ADX:27 güçlü trend",
+        "❌ Ichimoku: bulut altında",
+        "❌ Parabolic SAR: düşüş",
+        "✅ RSI:32.25 alım fırsatı bölgesi",
+        "✅ MACD: sinyal üstünde",
+        "✅ Stoch:15 aşırı satım",
+        "✅ MACD pozitif ıraksama",
+        "❌ OBV: para çıkışı var",
+        "✅ F/K:9.6 değer hissesi",
+        "✅ ROE:19.1% iyi karlılık",
+        "❌ D/E:28.79 yüksek borç",
+        "❌ FCF negatif",
+        "✅ YoY büyüme:17.7%",
+        "❌ Sharpe:-2.81 negatif"
+      ]
+    }
+  ],
+  "hisseler": [
+    {
+      "ticker": "AGHOL",
+      "isim": "AG Anadolu Grubu Holding A.S.",
+      "sektor": "Industrials",
+      "fiyat": 22.88,
+      "degisim_1g": -3.87,
+      "degisim_1h": -2.56,
+      "degisim_6ay": -31.41,
+      "rsi_14": 41.62,
+      "stoch_k": 11.65,
+      "stoch_d": 55.66,
+      "macd": -0.7651,
+      "macd_sinyal": -0.9403,
+      "macd_hist": 0.1751,
+      "sma_50": 23.77,
+      "sma_200": 26.29,
+      "bb_ust": 24.78,
+      "bb_orta": 23.77,
+      "bb_alt": 22.75,
+      "bb_pct": 0.065,
+      "atr": 0.8329,
+      "volatilite": 40.97,
+      "yillik_getiri": -65.19,
+      "obv_trend": "-2410035",
+      "hacim_ort": 3595019,
+      "destek": 22.84,
+      "direnc": 24.68,
+      "fib": {
+        "0.0": 22.84,
+        "0.236": 25.52,
+        "0.382": 27.17,
+        "0.5": 28.51,
+        "0.618": 29.85,
+        "1.0": 34.18,
+        "1.272": 37.26,
+        "1.618": 41.19
+      },
+      "adx": 42.16,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 24.25,
+        "kijun": 25.62,
+        "senkou_a": 29.26,
+        "senkou_b": 30.52,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 30.52,
+        "bulut_alt": 29.26
+      },
+      "sar_deger": 24.7,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 14.389936,
+      "pd_dd": 0.38251913,
+      "temettü_verimi": 283.0,
+      "piyasa_degeri_m": 55721.0,
+      "roe": 4.4,
+      "roa": 2.7,
+      "borc_ozsermaye": 45.0,
+      "fcf_m": 6279.0,
+      "gelir_buyume_yoy": 2.3,
+      "sharpe": -2.62,
+      "max_drawdown": -36.17,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 35.32,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 37.26,
+            "agirlik_pct": 20,
+            "upside_pct": 62.8
+          },
+          "fib162": {
+            "fiyat": 41.19,
+            "agirlik_pct": 10,
+            "upside_pct": 80.0
+          },
+          "direnc": {
+            "fiyat": 24.68,
+            "agirlik_pct": 20,
+            "upside_pct": 7.9
+          },
+          "atr_rr3": {
+            "fiyat": 26.63,
+            "agirlik_pct": 15,
+            "upside_pct": 16.4
+          },
+          "bollinger": {
+            "fiyat": 24.78,
+            "agirlik_pct": 10,
+            "upside_pct": 8.3
+          },
+          "analist": {
+            "fiyat": 49.35,
+            "agirlik_pct": 25,
+            "upside_pct": 115.7
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "ALARK",
+      "isim": "Alarko Holding A.S.",
+      "sektor": "Industrials",
+      "fiyat": 106.8,
+      "degisim_1g": -0.47,
+      "degisim_1h": 4.09,
+      "degisim_6ay": 4.5,
+      "rsi_14": 45.38,
+      "stoch_k": 65.55,
+      "stoch_d": 63.99,
+      "macd": 0.6349,
+      "macd_sinyal": 0.4028,
+      "macd_hist": 0.2321,
+      "sma_50": 105.01,
+      "sma_200": 103.38,
+      "bb_ust": 110.97,
+      "bb_orta": 105.01,
+      "bb_alt": 99.04,
+      "bb_pct": 0.65,
+      "atr": 3.175,
+      "volatilite": 38.18,
+      "yillik_getiri": 15.79,
+      "obv_trend": "14938275",
+      "hacim_ort": 3062640,
+      "destek": 99.3,
+      "direnc": 109.4,
+      "fib": {
+        "0.0": 91.8,
+        "0.236": 96.12,
+        "0.382": 98.79,
+        "0.5": 100.95,
+        "0.618": 103.11,
+        "1.0": 110.1,
+        "1.272": 115.08,
+        "1.618": 121.41
+      },
+      "adx": 10.06,
+      "golden_cross_durum": "SMA20_USTUNDE",
+      "ichimoku": {
+        "tenkan": 105.95,
+        "kijun": 107.0,
+        "senkou_a": 104.67,
+        "senkou_b": 107.75,
+        "durum": "BULUT_ICINDE",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 107.75,
+        "bulut_alt": 104.67
+      },
+      "sar_deger": 100.13,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 6.894771,
+      "pd_dd": 0.4423148,
+      "temettü_verimi": 297.0,
+      "piyasa_degeri_m": 44485.0,
+      "roe": 6.2,
+      "roa": 0.8,
+      "borc_ozsermaye": 39.41,
+      "fcf_m": -28336.0,
+      "gelir_buyume_yoy": 732.7,
+      "sharpe": -0.69,
+      "max_drawdown": -21.81,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 140.74,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 115.08,
+            "agirlik_pct": 20,
+            "upside_pct": 7.8
+          },
+          "fib162": {
+            "fiyat": 121.41,
+            "agirlik_pct": 10,
+            "upside_pct": 13.7
+          },
+          "direnc": {
+            "fiyat": 109.4,
+            "agirlik_pct": 20,
+            "upside_pct": 2.4
+          },
+          "atr_rr3": {
+            "fiyat": 121.09,
+            "agirlik_pct": 15,
+            "upside_pct": 13.4
+          },
+          "bollinger": {
+            "fiyat": 110.97,
+            "agirlik_pct": 10,
+            "upside_pct": 3.9
+          },
+          "analist": {
+            "fiyat": 181.66,
+            "agirlik_pct": 25,
+            "upside_pct": 70.1
+          },
+          "fk_deger": {
+            "fiyat": 185.88,
+            "agirlik_pct": 20,
+            "upside_pct": 74.0
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "DOHOL",
+      "isim": "Dogan Sirketler Grubu Holding A.S.",
+      "sektor": "Industrials",
+      "fiyat": 18.18,
+      "degisim_1g": 0.78,
+      "degisim_1h": 0.94,
+      "degisim_6ay": -14.57,
+      "rsi_14": 74.64,
+      "stoch_k": 95.49,
+      "stoch_d": 91.43,
+      "macd": 0.3989,
+      "macd_sinyal": -0.063,
+      "macd_hist": 0.4619,
+      "sma_50": 15.75,
+      "sma_200": 16.44,
+      "bb_ust": 18.55,
+      "bb_orta": 15.75,
+      "bb_alt": 12.96,
+      "bb_pct": 0.934,
+      "atr": 0.6986,
+      "volatilite": 37.0,
+      "yillik_getiri": -24.02,
+      "obv_trend": "-17351403",
+      "hacim_ort": 13724149,
+      "destek": 14.34,
+      "direnc": 18.18,
+      "fib": {
+        "0.0": 14.34,
+        "0.236": 15.61,
+        "0.382": 16.4,
+        "0.5": 17.03,
+        "0.618": 17.66,
+        "1.0": 19.72,
+        "1.272": 21.18,
+        "1.618": 23.04
+      },
+      "adx": 47.03,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 16.49,
+        "kijun": 16.49,
+        "senkou_a": 17.67,
+        "senkou_b": 19.27,
+        "durum": "BULUT_ICINDE",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 19.27,
+        "bulut_alt": 17.67
+      },
+      "sar_deger": 14.83,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlari": [],
+      "fk_orani": 5.8645163,
+      "pd_dd": 0.45687577,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 46771.0,
+      "roe": 9.0,
+      "roa": 3.1,
+      "borc_ozsermaye": 38.68,
+      "fcf_m": 1757.0,
+      "gelir_buyume_yoy": 6.0,
+      "sharpe": -1.78,
+      "max_drawdown": -36.72,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 27.29,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 21.18,
+            "agirlik_pct": 20,
+            "upside_pct": 16.5
+          },
+          "fib162": {
+            "fiyat": 23.04,
+            "agirlik_pct": 10,
+            "upside_pct": 26.7
+          },
+          "atr_rr3": {
+            "fiyat": 21.32,
+            "agirlik_pct": 15,
+            "upside_pct": 17.3
+          },
+          "bollinger": {
+            "fiyat": 18.55,
+            "agirlik_pct": 10,
+            "upside_pct": 2.0
+          },
+          "analist": {
+            "fiyat": 33.02,
+            "agirlik_pct": 25,
+            "upside_pct": 81.6
+          },
+          "fk_deger": {
+            "fiyat": 37.2,
+            "agirlik_pct": 20,
+            "upside_pct": 104.6
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "KCHOL",
+      "isim": "Koç Holding A.S.",
+      "sektor": "Industrials",
+      "fiyat": 178.4,
+      "degisim_1g": -1.6,
+      "degisim_1h": 0.17,
+      "degisim_6ay": -9.53,
+      "rsi_14": 28.72,
+      "stoch_k": 4.08,
+      "stoch_d": 14.94,
+      "macd": -4.619,
+      "macd_sinyal": -4.8604,
+      "macd_hist": 0.2414,
+      "sma_50": 183.84,
+      "sma_200": 194.38,
+      "bb_ust": 193.14,
+      "bb_orta": 183.84,
+      "bb_alt": 174.53,
+      "bb_pct": 0.208,
+      "atr": 4.0214,
+      "volatilite": 31.48,
+      "yillik_getiri": -14.65,
+      "obv_trend": "115354003",
+      "hacim_ort": 24194177,
+      "destek": 178.1,
+      "direnc": 192.8,
+      "fib": {
+        "0.0": 178.1,
+        "0.236": 186.78,
+        "0.382": 192.16,
+        "0.5": 196.5,
+        "0.618": 200.84,
+        "1.0": 214.9,
+        "1.272": 224.91,
+        "1.618": 237.64
+      },
+      "adx": 46.16,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 182.85,
+        "kijun": 193.75,
+        "senkou_a": 207.7,
+        "senkou_b": 214.75,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 214.75,
+        "bulut_alt": 207.7
+      },
+      "sar_deger": 177.94,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlari": [],
+      "fk_orani": 7.062549,
+      "pd_dd": 0.530935,
+      "temettü_verimi": 377.0,
+      "piyasa_degeri_m": 452245.0,
+      "roe": 10.2,
+      "roa": 2.1,
+      "borc_ozsermaye": 120.02,
+      "fcf_m": 55053.0,
+      "gelir_buyume_yoy": 15.3,
+      "sharpe": -1.8,
+      "max_drawdown": -21.02,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 247.57,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 224.91,
+            "agirlik_pct": 20,
+            "upside_pct": 26.1
+          },
+          "fib162": {
+            "fiyat": 237.64,
+            "agirlik_pct": 10,
+            "upside_pct": 33.2
+          },
+          "direnc": {
+            "fiyat": 192.8,
+            "agirlik_pct": 20,
+            "upside_pct": 8.1
+          },
+          "atr_rr3": {
+            "fiyat": 196.5,
+            "agirlik_pct": 15,
+            "upside_pct": 10.1
+          },
+          "bollinger": {
+            "fiyat": 193.14,
+            "agirlik_pct": 10,
+            "upside_pct": 8.3
+          },
+          "analist": {
+            "fiyat": 321.46,
+            "agirlik_pct": 25,
+            "upside_pct": 80.2
+          },
+          "fk_deger": {
+            "fiyat": 303.12,
+            "agirlik_pct": 20,
+            "upside_pct": 69.9
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "SAHOL",
+      "isim": "Haci Ömer Sabanci Holding A.S.",
+      "sektor": "Financial Services",
+      "fiyat": 74.2,
+      "degisim_1g": -1.98,
+      "degisim_1h": 2.91,
+      "degisim_6ay": -26.9,
+      "rsi_14": 33.46,
+      "stoch_k": 30.43,
+      "stoch_d": 36.82,
+      "macd": -1.8941,
+      "macd_sinyal": -2.3015,
+      "macd_hist": 0.4073,
+      "sma_50": 74.81,
+      "sma_200": 80.58,
+      "bb_ust": 78.12,
+      "bb_orta": 74.81,
+      "bb_alt": 71.5,
+      "bb_pct": 0.408,
+      "atr": 1.8179,
+      "volatilite": 31.0,
+      "yillik_getiri": -56.35,
+      "obv_trend": "-111172406",
+      "hacim_ort": 33213022,
+      "destek": 72.1,
+      "direnc": 78.45,
+      "fib": {
+        "0.0": 72.1,
+        "0.236": 76.14,
+        "0.382": 78.63,
+        "0.5": 80.65,
+        "0.618": 82.67,
+        "1.0": 89.2,
+        "1.272": 93.85,
+        "1.618": 99.77
+      },
+      "adx": 31.45,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 75.05,
+        "kijun": 79.78,
+        "senkou_a": 86.71,
+        "senkou_b": 90.6,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 90.6,
+        "bulut_alt": 86.71
+      },
+      "sar_deger": 78.08,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlari": [],
+      "fk_orani": 5.751938,
+      "pd_dd": 0.347362,
+      "temettü_verimi": 190.0,
+      "piyasa_degeri_m": 153433.0,
+      "roe": 6.0,
+      "roa": 0.9,
+      "borc_ozsermaye": null,
+      "fcf_m": null,
+      "gelir_buyume_yoy": -13.5,
+      "sharpe": -3.17,
+      "max_drawdown": -28.97,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 108.76,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 93.85,
+            "agirlik_pct": 20,
+            "upside_pct": 26.5
+          },
+          "fib162": {
+            "fiyat": 99.77,
+            "agirlik_pct": 10,
+            "upside_pct": 34.5
+          },
+          "direnc": {
+            "fiyat": 78.45,
+            "agirlik_pct": 20,
+            "upside_pct": 5.7
+          },
+          "atr_rr3": {
+            "fiyat": 82.38,
+            "agirlik_pct": 15,
+            "upside_pct": 11.0
+          },
+          "bollinger": {
+            "fiyat": 78.12,
+            "agirlik_pct": 10,
+            "upside_pct": 5.3
+          },
+          "analist": {
+            "fiyat": 160.42,
+            "agirlik_pct": 25,
+            "upside_pct": 116.2
+          },
+          "fk_deger": {
+            "fiyat": 129.0,
+            "agirlik_pct": 20,
+            "upside_pct": 73.9
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "ARCLK",
+      "isim": "Arçelik Anonim Sirketi",
+      "sektor": "Consumer Cyclical",
+      "fiyat": 55.3,
+      "degisim_1g": -2.38,
+      "degisim_1h": -4.24,
+      "degisim_6ay": -46.36,
+      "rsi_14": 10.38,
+      "stoch_k": 1.9,
+      "stoch_d": 0.63,
+      "macd": -2.8163,
+      "macd_sinyal": -2.8909,
+      "macd_hist": 0.0745,
+      "sma_50": 59.6,
+      "sma_200": 65.76,
+      "bb_ust": 64.26,
+      "bb_orta": 59.6,
+      "bb_alt": 54.93,
+      "bb_pct": 0.039,
+      "atr": 1.3964,
+      "volatilite": 27.77,
+      "yillik_getiri": -117.56,
+      "obv_trend": "-5971102",
+      "hacim_ort": 1211010,
+      "destek": 55.3,
+      "direnc": 63.7,
+      "fib": {
+        "0.0": 55.3,
+        "0.236": 62.1,
+        "0.382": 66.3,
+        "0.5": 69.7,
+        "0.618": 73.1,
+        "1.0": 84.1,
+        "1.272": 91.93,
+        "1.618": 101.9
+      },
+      "adx": 32.1,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 58.38,
+        "kijun": 63.0,
+        "senkou_a": 72.48,
+        "senkou_b": 82.7,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 82.7,
+        "bulut_alt": 72.48
+      },
+      "sar_deger": 61.32,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "fk_orani": null,
+      "pd_dd": 0.51501745,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 37368.0,
+      "roe": -7.4,
+      "roa": 0.2,
+      "borc_ozsermaye": 379.32,
+      "fcf_m": -52068.0,
+      "gelir_buyume_yoy": -13.9,
+      "sharpe": -5.75,
+      "max_drawdown": -46.88,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 88.13,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 91.93,
+            "agirlik_pct": 20,
+            "upside_pct": 66.2
+          },
+          "fib162": {
+            "fiyat": 101.9,
+            "agirlik_pct": 10,
+            "upside_pct": 84.3
+          },
+          "direnc": {
+            "fiyat": 63.7,
+            "agirlik_pct": 20,
+            "upside_pct": 15.2
+          },
+          "atr_rr3": {
+            "fiyat": 61.58,
+            "agirlik_pct": 15,
+            "upside_pct": 11.4
+          },
+          "bollinger": {
+            "fiyat": 64.26,
+            "agirlik_pct": 10,
+            "upside_pct": 16.2
+          },
+          "analist": {
+            "fiyat": 124.61,
+            "agirlik_pct": 25,
+            "upside_pct": 125.3
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "ASELS",
+      "isim": "ASELSAN Elektronik Sanayi ve Ticaret Anonim Sirketi",
+      "sektor": "Industrials",
+      "fiyat": 360.75,
+      "degisim_1g": 0.63,
+      "degisim_1h": 6.02,
+      "degisim_6ay": -8.49,
+      "rsi_14": 68.12,
+      "stoch_k": 87.8,
+      "stoch_d": 86.38,
+      "macd": 4.7699,
+      "macd_sinyal": 2.1994,
+      "macd_hist": 2.5705,
+      "sma_50": 340.29,
+      "sma_200": 340.18,
+      "bb_ust": 366.82,
+      "bb_orta": 340.29,
+      "bb_alt": 313.76,
+      "bb_pct": 0.886,
+      "atr": 11.2679,
+      "volatilite": 48.0,
+      "yillik_getiri": -5.92,
+      "obv_trend": "52213674",
+      "hacim_ort": 34579410,
+      "destek": 313.75,
+      "direnc": 360.75,
+      "fib": {
+        "0.0": 313.75,
+        "0.236": 328.32,
+        "0.382": 337.34,
+        "0.5": 344.63,
+        "0.618": 351.92,
+        "1.0": 375.51,
+        "1.272": 392.3,
+        "1.618": 413.67
+      },
+      "adx": 26.91,
+      "golden_cross_durum": "GOLDEN_CROSS(20/50)",
+      "ichimoku": {
+        "tenkan": 356.62,
+        "kijun": 344.75,
+        "senkou_a": 348.29,
+        "senkou_b": 370.89,
+        "durum": "BULUT_ICINDE",
+        "tenkan_kijun": "YUKARI",
+        "bulut_ust": 370.89,
+        "bulut_alt": 348.29
+      },
+      "sar_deger": 334.05,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "THREE_WHITE_SOLDIERS(GUCLU_AL)"
+      ],
+      "fk_orani": 36.73625,
+      "pd_dd": 4.9109025,
+      "temettü_verimi": 12.0,
+      "piyasa_degeri_m": 1645020.0,
+      "roe": 15.6,
+      "roa": 6.5,
+      "borc_ozsermaye": 25.59,
+      "fcf_m": -95345.0,
+      "gelir_buyume_yoy": 35.1,
+      "sharpe": -1.0,
+      "max_drawdown": -22.24,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 419.23,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 392.3,
+            "agirlik_pct": 20,
+            "upside_pct": 8.7
+          },
+          "fib162": {
+            "fiyat": 413.67,
+            "agirlik_pct": 10,
+            "upside_pct": 14.7
+          },
+          "atr_rr3": {
+            "fiyat": 411.46,
+            "agirlik_pct": 15,
+            "upside_pct": 14.1
+          },
+          "bollinger": {
+            "fiyat": 366.82,
+            "agirlik_pct": 10,
+            "upside_pct": 1.7
+          },
+          "analist": {
+            "fiyat": 468.62,
+            "agirlik_pct": 25,
+            "upside_pct": 29.9
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "PETKM",
+      "isim": "Petkim Petrokimya Holding Anonim Sirketi",
+      "sektor": "Basic Materials",
+      "fiyat": 14.42,
+      "degisim_1g": -1.57,
+      "degisim_1h": -0.62,
+      "degisim_6ay": -28.83,
+      "rsi_14": 33.67,
+      "stoch_k": 23.36,
+      "stoch_d": 31.38,
+      "macd": -0.4934,
+      "macd_sinyal": -0.6165,
+      "macd_hist": 0.1232,
+      "sma_50": 14.76,
+      "sma_200": 16.33,
+      "bb_ust": 15.63,
+      "bb_orta": 14.76,
+      "bb_alt": 13.89,
+      "bb_pct": 0.304,
+      "atr": 0.4536,
+      "volatilite": 50.7,
+      "yillik_getiri": -53.68,
+      "obv_trend": "197536833",
+      "hacim_ort": 57164842,
+      "destek": 14.21,
+      "direnc": 15.67,
+      "fib": {
+        "0.0": 14.21,
+        "0.236": 15.78,
+        "0.382": 16.76,
+        "0.5": 17.54,
+        "0.618": 18.33,
+        "1.0": 20.88,
+        "1.272": 22.69,
+        "1.618": 25.0
+      },
+      "adx": 21.92,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 14.79,
+        "kijun": 15.45,
+        "senkou_a": 18.18,
+        "senkou_b": 21.7,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 21.7,
+        "bulut_alt": 18.18
+      },
+      "sar_deger": 14.12,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlari": [],
+      "fk_orani": null,
+      "pd_dd": 0.46827304,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 36546.0,
+      "roe": -0.3,
+      "roa": -3.3,
+      "borc_ozsermaye": 74.77,
+      "fcf_m": 6175.0,
+      "gelir_buyume_yoy": 11.0,
+      "sharpe": -1.89,
+      "max_drawdown": -45.14,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 19.13,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 22.69,
+            "agirlik_pct": 20,
+            "upside_pct": 57.4
+          },
+          "fib162": {
+            "fiyat": 25.0,
+            "agirlik_pct": 10,
+            "upside_pct": 73.4
+          },
+          "direnc": {
+            "fiyat": 15.67,
+            "agirlik_pct": 20,
+            "upside_pct": 8.7
+          },
+          "atr_rr3": {
+            "fiyat": 16.46,
+            "agirlik_pct": 15,
+            "upside_pct": 14.1
+          },
+          "bollinger": {
+            "fiyat": 15.63,
+            "agirlik_pct": 10,
+            "upside_pct": 8.4
+          },
+          "analist": {
+            "fiyat": 19.71,
+            "agirlik_pct": 25,
+            "upside_pct": 36.7
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "PGSUS",
+      "isim": "Pegasus Hava Tasimaciligi Anonim Sirketi",
+      "sektor": "Industrials",
+      "fiyat": 166.0,
+      "degisim_1g": -3.09,
+      "degisim_1h": 2.34,
+      "degisim_6ay": -9.04,
+      "rsi_14": 68.2,
+      "stoch_k": 76.66,
+      "stoch_d": 88.97,
+      "macd": 5.4808,
+      "macd_sinyal": 4.1478,
+      "macd_hist": 1.333,
+      "sma_50": 155.69,
+      "sma_200": 145.65,
+      "bb_ust": 171.8,
+      "bb_orta": 155.69,
+      "bb_alt": 139.59,
+      "bb_pct": 0.82,
+      "atr": 5.7571,
+      "volatilite": 34.44,
+      "yillik_getiri": -12.66,
+      "obv_trend": "60876602",
+      "hacim_ort": 8183752,
+      "destek": 146.0,
+      "direnc": 171.3,
+      "fib": {
+        "0.0": 115.0,
+        "0.236": 128.29,
+        "0.382": 136.51,
+        "0.5": 143.15,
+        "0.618": 149.79,
+        "1.0": 171.3,
+        "1.272": 186.61,
+        "1.618": 206.09
+      },
+      "adx": 34.25,
+      "golden_cross_durum": "SMA20_USTUNDE",
+      "ichimoku": {
+        "tenkan": 161.4,
+        "kijun": 160.3,
+        "senkou_a": 144.88,
+        "senkou_b": 141.0,
+        "durum": "BULUT_USTU",
+        "tenkan_kijun": "YUKARI",
+        "bulut_ust": 144.88,
+        "bulut_alt": 141.0
+      },
+      "sar_deger": 154.1,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 488.2353,
+      "pd_dd": 0.63005036,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 83000.0,
+      "roe": -0.7,
+      "roa": 1.2,
+      "borc_ozsermaye": 214.68,
+      "fcf_m": 33616.0,
+      "gelir_buyume_yoy": 37.7,
+      "sharpe": -1.59,
+      "max_drawdown": -36.99,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 196.22,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 186.61,
+            "agirlik_pct": 20,
+            "upside_pct": 12.4
+          },
+          "fib162": {
+            "fiyat": 206.09,
+            "agirlik_pct": 10,
+            "upside_pct": 24.2
+          },
+          "direnc": {
+            "fiyat": 171.3,
+            "agirlik_pct": 20,
+            "upside_pct": 3.2
+          },
+          "atr_rr3": {
+            "fiyat": 191.91,
+            "agirlik_pct": 15,
+            "upside_pct": 15.6
+          },
+          "bollinger": {
+            "fiyat": 171.8,
+            "agirlik_pct": 10,
+            "upside_pct": 3.5
+          },
+          "analist": {
+            "fiyat": 232.25,
+            "agirlik_pct": 25,
+            "upside_pct": 39.9
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "TAVHL",
+      "isim": "TAV Havalimanlari Holding A.S.",
+      "sektor": "Industrials",
+      "fiyat": 280.75,
+      "degisim_1g": -2.01,
+      "degisim_1h": 0.63,
+      "degisim_6ay": -1.23,
+      "rsi_14": 33.33,
+      "stoch_k": 11.38,
+      "stoch_d": 21.41,
+      "macd": -0.6738,
+      "macd_sinyal": 0.172,
+      "macd_hist": -0.8458,
+      "sma_50": 286.56,
+      "sma_200": 283.58,
+      "bb_ust": 298.85,
+      "bb_orta": 286.56,
+      "bb_alt": 274.27,
+      "bb_pct": 0.264,
+      "atr": 8.9107,
+      "volatilite": 35.49,
+      "yillik_getiri": 3.84,
+      "obv_trend": "-1794681",
+      "hacim_ort": 3114719,
+      "destek": 279.0,
+      "direnc": 303.0,
+      "fib": {
+        "0.0": 250.0,
+        "0.236": 262.74,
+        "0.382": 270.63,
+        "0.5": 277.0,
+        "0.618": 283.37,
+        "1.0": 304.0,
+        "1.272": 318.69,
+        "1.618": 337.37
+      },
+      "adx": 12.81,
+      "golden_cross_durum": "SMA20_USTUNDE",
+      "ichimoku": {
+        "tenkan": 290.25,
+        "kijun": 297.12,
+        "senkou_a": 290.94,
+        "senkou_b": 284.66,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 290.94,
+        "bulut_alt": 284.66
+      },
+      "sar_deger": 302.89,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "NEG_IRAKSAMA",
+      "macd_iraksama": "NEG_IRAKSAMA",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlari": [],
+      "fk_orani": 12.967668,
+      "pd_dd": 1.060074,
+      "temettü_verimi": 127.0,
+      "piyasa_degeri_m": 101991.0,
+      "roe": 10.5,
+      "roa": 4.0,
+      "borc_ozsermaye": 131.18,
+      "fcf_m": -8031.0,
+      "gelir_buyume_yoy": 21.2,
+      "sharpe": -1.08,
+      "max_drawdown": -12.89,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 342.86,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 318.69,
+            "agirlik_pct": 20,
+            "upside_pct": 13.5
+          },
+          "fib162": {
+            "fiyat": 337.37,
+            "agirlik_pct": 10,
+            "upside_pct": 20.2
+          },
+          "direnc": {
+            "fiyat": 303.0,
+            "agirlik_pct": 20,
+            "upside_pct": 7.9
+          },
+          "atr_rr3": {
+            "fiyat": 320.85,
+            "agirlik_pct": 15,
+            "upside_pct": 14.3
+          },
+          "bollinger": {
+            "fiyat": 298.85,
+            "agirlik_pct": 10,
+            "upside_pct": 6.4
+          },
+          "analist": {
+            "fiyat": 427.08,
+            "agirlik_pct": 25,
+            "upside_pct": 52.1
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "THYAO",
+      "isim": "Türk Hava Yollari Anonim Ortakligi",
+      "sektor": "Industrials",
+      "fiyat": 333.25,
+      "degisim_1g": -1.84,
+      "degisim_1h": 1.68,
+      "degisim_6ay": 2.62,
+      "rsi_14": 61.51,
+      "stoch_k": 71.62,
+      "stoch_d": 84.22,
+      "macd": 8.0578,
+      "macd_sinyal": 7.3498,
+      "macd_hist": 0.7081,
+      "sma_50": 322.04,
+      "sma_200": 302.87,
+      "bb_ust": 343.68,
+      "bb_orta": 322.04,
+      "bb_alt": 300.39,
+      "bb_pct": 0.759,
+      "atr": 9.0357,
+      "volatilite": 34.4,
+      "yillik_getiri": 10.83,
+      "obv_trend": "60673847",
+      "hacim_ort": 31568703,
+      "destek": 309.5,
+      "direnc": 339.5,
+      "fib": {
+        "0.0": 242.2,
+        "0.236": 265.16,
+        "0.382": 279.37,
+        "0.5": 290.85,
+        "0.618": 302.33,
+        "1.0": 339.5,
+        "1.272": 365.97,
+        "1.618": 399.63
+      },
+      "adx": 29.01,
+      "golden_cross_durum": "SMA20_USTUNDE",
+      "ichimoku": {
+        "tenkan": 331.25,
+        "kijun": 328.0,
+        "senkou_a": 298.88,
+        "senkou_b": 289.12,
+        "durum": "BULUT_USTU",
+        "tenkan_kijun": "YUKARI",
+        "bulut_ust": 298.88,
+        "bulut_alt": 289.12
+      },
+      "sar_deger": 315.6,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "NEG_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "EVENING_STAR(SAT)"
+      ],
+      "fk_orani": null,
+      "pd_dd": 19.777447,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 457313.0,
+      "roe": 11.9,
+      "roa": 1.3,
+      "borc_ozsermaye": 88.78,
+      "fcf_m": 353.0,
+      "gelir_buyume_yoy": 19.3,
+      "sharpe": -0.91,
+      "max_drawdown": -30.45,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 388.0,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 365.97,
+            "agirlik_pct": 20,
+            "upside_pct": 9.8
+          },
+          "fib162": {
+            "fiyat": 399.63,
+            "agirlik_pct": 10,
+            "upside_pct": 19.9
+          },
+          "direnc": {
+            "fiyat": 339.5,
+            "agirlik_pct": 20,
+            "upside_pct": 1.9
+          },
+          "atr_rr3": {
+            "fiyat": 373.91,
+            "agirlik_pct": 15,
+            "upside_pct": 12.2
+          },
+          "bollinger": {
+            "fiyat": 343.68,
+            "agirlik_pct": 10,
+            "upside_pct": 3.1
+          },
+          "analist": {
+            "fiyat": 465.96,
+            "agirlik_pct": 25,
+            "upside_pct": 39.8
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "TCELL",
+      "isim": "Turkcell Iletisim Hizmetleri A.S.",
+      "sektor": "Communication Services",
+      "fiyat": 80.8,
+      "degisim_1g": -2.88,
+      "degisim_1h": 1.57,
+      "degisim_6ay": -24.94,
+      "rsi_14": 42.91,
+      "stoch_k": 58.69,
+      "stoch_d": 69.64,
+      "macd": -1.5583,
+      "macd_sinyal": -2.1233,
+      "macd_hist": 0.5651,
+      "sma_50": 81.18,
+      "sma_200": 86.1,
+      "bb_ust": 86.58,
+      "bb_orta": 81.18,
+      "bb_alt": 75.79,
+      "bb_pct": 0.465,
+      "atr": 2.6965,
+      "volatilite": 31.96,
+      "yillik_getiri": -50.88,
+      "obv_trend": "2220057",
+      "hacim_ort": 18951240,
+      "destek": 76.2,
+      "direnc": 85.16,
+      "fib": {
+        "0.0": 76.2,
+        "0.236": 80.82,
+        "0.382": 83.67,
+        "0.5": 85.98,
+        "0.618": 88.29,
+        "1.0": 95.76,
+        "1.272": 101.08,
+        "1.618": 107.85
+      },
+      "adx": 56.35,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 81.3,
+        "kijun": 85.79,
+        "senkou_a": 90.9,
+        "senkou_b": 93.41,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 93.41,
+        "bulut_alt": 90.9
+      },
+      "sar_deger": 76.88,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlari": [],
+      "fk_orani": 7.9763083,
+      "pd_dd": 0.52688897,
+      "temettü_verimi": 485.0,
+      "piyasa_degeri_m": 175857.0,
+      "roe": 6.1,
+      "roa": 3.8,
+      "borc_ozsermaye": 67.88,
+      "fcf_m": 9554.0,
+      "gelir_buyume_yoy": 6.2,
+      "sharpe": -2.91,
+      "max_drawdown": -29.21,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 120.24,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 101.08,
+            "agirlik_pct": 20,
+            "upside_pct": 25.1
+          },
+          "fib162": {
+            "fiyat": 107.85,
+            "agirlik_pct": 10,
+            "upside_pct": 33.5
+          },
+          "direnc": {
+            "fiyat": 85.16,
+            "agirlik_pct": 20,
+            "upside_pct": 5.4
+          },
+          "atr_rr3": {
+            "fiyat": 92.93,
+            "agirlik_pct": 15,
+            "upside_pct": 15.0
+          },
+          "bollinger": {
+            "fiyat": 86.58,
+            "agirlik_pct": 10,
+            "upside_pct": 7.2
+          },
+          "analist": {
+            "fiyat": 148.77,
+            "agirlik_pct": 25,
+            "upside_pct": 84.1
+          },
+          "fk_deger": {
+            "fiyat": 182.34,
+            "agirlik_pct": 20,
+            "upside_pct": 125.7
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "BIMAS",
+      "isim": "BIM Birlesik Magazalar A.S.",
+      "sektor": "Consumer Defensive",
+      "fiyat": 389.25,
+      "degisim_1g": -2.14,
+      "degisim_1h": 1.7,
+      "degisim_6ay": 3.98,
+      "rsi_14": 62.14,
+      "stoch_k": 73.44,
+      "stoch_d": 85.15,
+      "macd": 4.4861,
+      "macd_sinyal": 1.7485,
+      "macd_hist": 2.7375,
+      "sma_50": 375.47,
+      "sma_200": 376.0,
+      "bb_ust": 399.99,
+      "bb_orta": 375.47,
+      "bb_alt": 350.95,
+      "bb_pct": 0.781,
+      "atr": 10.1364,
+      "volatilite": 31.55,
+      "yillik_getiri": 12.57,
+      "obv_trend": "28070541",
+      "hacim_ort": 9889411,
+      "destek": 357.48,
+      "direnc": 397.75,
+      "fib": {
+        "0.0": 345.3,
+        "0.236": 362.72,
+        "0.382": 373.49,
+        "0.5": 382.2,
+        "0.618": 390.9,
+        "1.0": 419.09,
+        "1.272": 439.15,
+        "1.618": 464.68
+      },
+      "adx": 40.09,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 388.67,
+        "kijun": 381.97,
+        "senkou_a": 384.62,
+        "senkou_b": 398.09,
+        "durum": "BULUT_ICINDE",
+        "tenkan_kijun": "YUKARI",
+        "bulut_ust": 398.09,
+        "bulut_alt": 384.62
+      },
+      "sar_deger": 374.29,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 13.867118,
+      "pd_dd": 2.0776732,
+      "temettü_verimi": 243.0,
+      "piyasa_degeri_m": 460592.0,
+      "roe": 16.1,
+      "roa": 3.8,
+      "borc_ozsermaye": 30.84,
+      "fcf_m": 21581.0,
+      "gelir_buyume_yoy": 5.4,
+      "sharpe": -0.93,
+      "max_drawdown": -19.88,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 459.42,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 439.15,
+            "agirlik_pct": 20,
+            "upside_pct": 12.8
+          },
+          "fib162": {
+            "fiyat": 464.68,
+            "agirlik_pct": 10,
+            "upside_pct": 19.4
+          },
+          "direnc": {
+            "fiyat": 397.75,
+            "agirlik_pct": 20,
+            "upside_pct": 2.2
+          },
+          "atr_rr3": {
+            "fiyat": 434.86,
+            "agirlik_pct": 15,
+            "upside_pct": 11.7
+          },
+          "bollinger": {
+            "fiyat": 399.99,
+            "agirlik_pct": 10,
+            "upside_pct": 2.8
+          },
+          "analist": {
+            "fiyat": 561.36,
+            "agirlik_pct": 25,
+            "upside_pct": 44.2
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "MGROS",
+      "isim": "Migros Ticaret A.S.",
+      "sektor": "Consumer Defensive",
+      "fiyat": 403.25,
+      "degisim_1g": -3.12,
+      "degisim_1h": -1.16,
+      "degisim_6ay": -40.3,
+      "rsi_14": 42.18,
+      "stoch_k": 49.1,
+      "stoch_d": 68.86,
+      "macd": -7.5945,
+      "macd_sinyal": -10.4404,
+      "macd_hist": 2.8459,
+      "sma_50": 406.48,
+      "sma_200": 432.06,
+      "bb_ust": 425.23,
+      "bb_orta": 406.48,
+      "bb_alt": 387.72,
+      "bb_pct": 0.414,
+      "atr": 11.25,
+      "volatilite": 34.99,
+      "yillik_getiri": -94.44,
+      "obv_trend": "14120673",
+      "hacim_ort": 2560555,
+      "destek": 388.25,
+      "direnc": 419.75,
+      "fib": {
+        "0.0": 388.25,
+        "0.236": 417.84,
+        "0.382": 436.14,
+        "0.5": 450.94,
+        "0.618": 465.73,
+        "1.0": 513.62,
+        "1.272": 547.72,
+        "1.618": 591.1
+      },
+      "adx": 34.82,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 414.12,
+        "kijun": 432.5,
+        "senkou_a": 466.46,
+        "senkou_b": 483.4,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 483.4,
+        "bulut_alt": 466.46
+      },
+      "sar_deger": 390.99,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 12.830098,
+      "pd_dd": 0.7186981,
+      "temettü_verimi": 266.0,
+      "piyasa_degeri_m": 71816.0,
+      "roe": 4.8,
+      "roa": 1.6,
+      "borc_ozsermaye": 38.85,
+      "fcf_m": 4228.0,
+      "gelir_buyume_yoy": 3.3,
+      "sharpe": -3.9,
+      "max_drawdown": -43.59,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 585.2,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 547.72,
+            "agirlik_pct": 20,
+            "upside_pct": 35.8
+          },
+          "fib162": {
+            "fiyat": 591.1,
+            "agirlik_pct": 10,
+            "upside_pct": 46.6
+          },
+          "direnc": {
+            "fiyat": 419.75,
+            "agirlik_pct": 20,
+            "upside_pct": 4.1
+          },
+          "atr_rr3": {
+            "fiyat": 453.88,
+            "agirlik_pct": 15,
+            "upside_pct": 12.6
+          },
+          "bollinger": {
+            "fiyat": 425.23,
+            "agirlik_pct": 10,
+            "upside_pct": 5.5
+          },
+          "analist": {
+            "fiyat": 887.97,
+            "agirlik_pct": 25,
+            "upside_pct": 120.2
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "EKGYO",
+      "isim": "Emlak Konut Gayrimenkul Yatirim Ortakligi A.S.",
+      "sektor": "Real Estate",
+      "fiyat": 14.57,
+      "degisim_1g": -4.4,
+      "degisim_1h": -1.55,
+      "degisim_6ay": -31.88,
+      "rsi_14": 28.28,
+      "stoch_k": 0.0,
+      "stoch_d": 22.61,
+      "macd": -0.6535,
+      "macd_sinyal": -0.6946,
+      "macd_hist": 0.0412,
+      "sma_50": 15.43,
+      "sma_200": 16.95,
+      "bb_ust": 16.67,
+      "bb_orta": 15.43,
+      "bb_alt": 14.19,
+      "bb_pct": 0.155,
+      "atr": 0.4479,
+      "volatilite": 41.5,
+      "yillik_getiri": -66.33,
+      "obv_trend": "-162107226",
+      "hacim_ort": 86101212,
+      "destek": 14.57,
+      "direnc": 16.66,
+      "fib": {
+        "0.0": 14.57,
+        "0.236": 15.83,
+        "0.382": 16.61,
+        "0.5": 17.24,
+        "0.618": 17.87,
+        "1.0": 19.91,
+        "1.272": 21.36,
+        "1.618": 23.21
+      },
+      "adx": 68.48,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 15.3,
+        "kijun": 16.87,
+        "senkou_a": 18.43,
+        "senkou_b": 19.69,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 19.69,
+        "bulut_alt": 18.43
+      },
+      "sar_deger": 15.46,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "EVENING_STAR(SAT)"
+      ],
+      "fk_orani": null,
+      "pd_dd": 0.34198666,
+      "temettü_verimi": 396.0,
+      "piyasa_degeri_m": 53343.0,
+      "roe": -3.1,
+      "roa": 4.0,
+      "borc_ozsermaye": 71.09,
+      "fcf_m": -81931.0,
+      "gelir_buyume_yoy": -6.0,
+      "sharpe": -2.61,
+      "max_drawdown": -35.19,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 22.31,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 21.36,
+            "agirlik_pct": 20,
+            "upside_pct": 46.6
+          },
+          "fib162": {
+            "fiyat": 23.21,
+            "agirlik_pct": 10,
+            "upside_pct": 59.3
+          },
+          "direnc": {
+            "fiyat": 16.66,
+            "agirlik_pct": 20,
+            "upside_pct": 14.3
+          },
+          "atr_rr3": {
+            "fiyat": 16.59,
+            "agirlik_pct": 15,
+            "upside_pct": 13.9
+          },
+          "bollinger": {
+            "fiyat": 16.67,
+            "agirlik_pct": 10,
+            "upside_pct": 14.4
+          },
+          "analist": {
+            "fiyat": 32.93,
+            "agirlik_pct": 25,
+            "upside_pct": 126.0
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "ENKAI",
+      "isim": "Enka Insaat ve Sanayi A.S.",
+      "sektor": "Industrials",
+      "fiyat": 78.1,
+      "degisim_1g": -2.62,
+      "degisim_1h": 3.1,
+      "degisim_6ay": -15.75,
+      "rsi_14": 41.41,
+      "stoch_k": 48.61,
+      "stoch_d": 58.47,
+      "macd": -0.3883,
+      "macd_sinyal": -0.608,
+      "macd_hist": 0.2197,
+      "sma_50": 77.99,
+      "sma_200": 78.52,
+      "bb_ust": 82.0,
+      "bb_orta": 77.99,
+      "bb_alt": 73.98,
+      "bb_pct": 0.514,
+      "atr": 2.2929,
+      "volatilite": 32.42,
+      "yillik_getiri": -28.2,
+      "obv_trend": "48364718",
+      "hacim_ort": 9300677,
+      "destek": 74.75,
+      "direnc": 81.65,
+      "fib": {
+        "0.0": 73.5,
+        "0.236": 76.18,
+        "0.382": 77.84,
+        "0.5": 79.17,
+        "0.618": 80.51,
+        "1.0": 84.85,
+        "1.272": 87.94,
+        "1.618": 91.86
+      },
+      "adx": 12.6,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 78.83,
+        "kijun": 79.67,
+        "senkou_a": 80.99,
+        "senkou_b": 83.12,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 83.12,
+        "bulut_alt": 80.99
+      },
+      "sar_deger": 74.72,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "BEARISH_ENGULFING(SAT)"
+      ],
+      "fk_orani": 15.019231,
+      "pd_dd": 51.89369,
+      "temettü_verimi": 375.0,
+      "piyasa_degeri_m": 457880.0,
+      "roe": 6.9,
+      "roa": 2.4,
+      "borc_ozsermaye": 1.8,
+      "fcf_m": 289.0,
+      "gelir_buyume_yoy": -14.1,
+      "sharpe": -2.17,
+      "max_drawdown": -21.56,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 94.23,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 87.94,
+            "agirlik_pct": 20,
+            "upside_pct": 12.6
+          },
+          "fib162": {
+            "fiyat": 91.86,
+            "agirlik_pct": 10,
+            "upside_pct": 17.6
+          },
+          "direnc": {
+            "fiyat": 81.65,
+            "agirlik_pct": 20,
+            "upside_pct": 4.5
+          },
+          "atr_rr3": {
+            "fiyat": 88.42,
+            "agirlik_pct": 15,
+            "upside_pct": 13.2
+          },
+          "bollinger": {
+            "fiyat": 82.0,
+            "agirlik_pct": 10,
+            "upside_pct": 5.0
+          },
+          "analist": {
+            "fiyat": 118.66,
+            "agirlik_pct": 25,
+            "upside_pct": 51.9
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "TKFEN",
+      "isim": "Tekfen Holding Anonim Sirketi",
+      "sektor": "Basic Materials",
+      "fiyat": 177.3,
+      "degisim_1g": -1.5,
+      "degisim_1h": -1.99,
+      "degisim_6ay": 34.83,
+      "rsi_14": 31.32,
+      "stoch_k": 13.08,
+      "stoch_d": 17.84,
+      "macd": -3.585,
+      "macd_sinyal": -3.3846,
+      "macd_hist": -0.2005,
+      "sma_50": 185.76,
+      "sma_200": 189.78,
+      "bb_ust": 193.94,
+      "bb_orta": 185.76,
+      "bb_alt": 177.57,
+      "bb_pct": -0.017,
+      "atr": 6.6714,
+      "volatilite": 64.17,
+      "yillik_getiri": 78.94,
+      "obv_trend": "-6932524",
+      "hacim_ort": 3669794,
+      "destek": 177.3,
+      "direnc": 193.2,
+      "fib": {
+        "0.0": 170.3,
+        "0.236": 193.36,
+        "0.382": 207.62,
+        "0.5": 219.15,
+        "0.618": 230.68,
+        "1.0": 268.0,
+        "1.272": 294.57,
+        "1.618": 328.38
+      },
+      "adx": 18.75,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 186.45,
+        "kijun": 191.95,
+        "senkou_a": 212.66,
+        "senkou_b": 229.0,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 229.0,
+        "bulut_alt": 212.66
+      },
+      "sar_deger": 197.42,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "fk_orani": null,
+      "pd_dd": 1.6049316,
+      "temettü_verimi": 18.0,
+      "piyasa_degeri_m": 65417.0,
+      "roe": -4.9,
+      "roa": 1.1,
+      "borc_ozsermaye": 44.09,
+      "fcf_m": 123.0,
+      "gelir_buyume_yoy": -20.4,
+      "sharpe": 0.58,
+      "max_drawdown": -38.63,
+      "kelly_f": 0.25,
+      "hedef_analiz": {
+        "hedef": 241.18,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 294.57,
+            "agirlik_pct": 20,
+            "upside_pct": 66.1
+          },
+          "fib162": {
+            "fiyat": 328.38,
+            "agirlik_pct": 10,
+            "upside_pct": 85.2
+          },
+          "direnc": {
+            "fiyat": 193.2,
+            "agirlik_pct": 20,
+            "upside_pct": 9.0
+          },
+          "atr_rr3": {
+            "fiyat": 207.32,
+            "agirlik_pct": 15,
+            "upside_pct": 16.9
+          },
+          "bollinger": {
+            "fiyat": 193.94,
+            "agirlik_pct": 10,
+            "upside_pct": 9.4
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "SISE",
+      "isim": "Türkiye Sise Ve Cam Fabrikalari A.S.",
+      "sektor": "Industrials",
+      "fiyat": 30.38,
+      "degisim_1g": -3.19,
+      "degisim_1h": 3.4,
+      "degisim_6ay": -34.41,
+      "rsi_14": 39.59,
+      "stoch_k": 35.17,
+      "stoch_d": 47.64,
+      "macd": -0.8324,
+      "macd_sinyal": -1.0481,
+      "macd_hist": 0.2157,
+      "sma_50": 30.74,
+      "sma_200": 33.11,
+      "bb_ust": 32.46,
+      "bb_orta": 30.74,
+      "bb_alt": 29.01,
+      "bb_pct": 0.396,
+      "atr": 0.8414,
+      "volatilite": 38.91,
+      "yillik_getiri": -74.75,
+      "obv_trend": "-8754898",
+      "hacim_ort": 32497826,
+      "destek": 29.38,
+      "direnc": 32.46,
+      "fib": {
+        "0.0": 29.38,
+        "0.236": 31.47,
+        "0.382": 32.76,
+        "0.5": 33.8,
+        "0.618": 34.84,
+        "1.0": 38.22,
+        "1.272": 40.62,
+        "1.618": 43.68
+      },
+      "adx": 42.63,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 30.86,
+        "kijun": 32.57,
+        "senkou_a": 35.69,
+        "senkou_b": 40.87,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 40.87,
+        "bulut_alt": 35.69
+      },
+      "sar_deger": 29.51,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlari": [],
+      "fk_orani": 8.755043,
+      "pd_dd": 0.28951254,
+      "temettü_verimi": 191.0,
+      "piyasa_degeri_m": 90910.0,
+      "roe": 2.3,
+      "roa": -0.5,
+      "borc_ozsermaye": 60.37,
+      "fcf_m": -47030.0,
+      "gelir_buyume_yoy": -5.3,
+      "sharpe": -3.0,
+      "max_drawdown": -36.57,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 41.18,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 40.62,
+            "agirlik_pct": 20,
+            "upside_pct": 33.7
+          },
+          "fib162": {
+            "fiyat": 43.68,
+            "agirlik_pct": 10,
+            "upside_pct": 43.8
+          },
+          "direnc": {
+            "fiyat": 32.46,
+            "agirlik_pct": 20,
+            "upside_pct": 6.8
+          },
+          "atr_rr3": {
+            "fiyat": 34.17,
+            "agirlik_pct": 15,
+            "upside_pct": 12.5
+          },
+          "bollinger": {
+            "fiyat": 32.46,
+            "agirlik_pct": 10,
+            "upside_pct": 6.8
+          },
+          "analist": {
+            "fiyat": 54.92,
+            "agirlik_pct": 25,
+            "upside_pct": 80.8
+          },
+          "fk_deger": {
+            "fiyat": 41.64,
+            "agirlik_pct": 20,
+            "upside_pct": 37.1
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "EREGL",
+      "isim": "Eregli Demir ve Çelik Fabrikalari T.A.S.",
+      "sektor": "Basic Materials",
+      "fiyat": 30.42,
+      "degisim_1g": -0.07,
+      "degisim_1h": 3.12,
+      "degisim_6ay": -24.59,
+      "rsi_14": 51.42,
+      "stoch_k": 55.56,
+      "stoch_d": 50.07,
+      "macd": -0.422,
+      "macd_sinyal": -0.5595,
+      "macd_hist": 0.1375,
+      "sma_50": 30.26,
+      "sma_200": 31.71,
+      "bb_ust": 31.78,
+      "bb_orta": 30.26,
+      "bb_alt": 28.75,
+      "bb_pct": 0.552,
+      "atr": 0.7229,
+      "volatilite": 42.09,
+      "yillik_getiri": -46.17,
+      "obv_trend": "-273424706",
+      "hacim_ort": 101053304,
+      "destek": 28.68,
+      "direnc": 32.66,
+      "fib": {
+        "0.0": 28.68,
+        "0.236": 30.79,
+        "0.382": 32.1,
+        "0.5": 33.16,
+        "0.618": 34.22,
+        "1.0": 37.64,
+        "1.272": 40.08,
+        "1.618": 43.18
+      },
+      "adx": 20.57,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 30.63,
+        "kijun": 31.74,
+        "senkou_a": 33.21,
+        "senkou_b": 35.25,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 35.25,
+        "bulut_alt": 33.21
+      },
+      "sar_deger": 33.33,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlari": [
+        "DOJI(KARARSIZ)"
+      ],
+      "fk_orani": 21.884892,
+      "pd_dd": 0.63192004,
+      "temettü_verimi": 182.0,
+      "piyasa_degeri_m": 204479.0,
+      "roe": 3.0,
+      "roa": 1.3,
+      "borc_ozsermaye": 46.86,
+      "fcf_m": 845.0,
+      "gelir_buyume_yoy": 34.6,
+      "sharpe": -2.09,
+      "max_drawdown": -35.11,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 37.78,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 40.08,
+            "agirlik_pct": 20,
+            "upside_pct": 31.8
+          },
+          "fib162": {
+            "fiyat": 43.18,
+            "agirlik_pct": 10,
+            "upside_pct": 41.9
+          },
+          "direnc": {
+            "fiyat": 32.66,
+            "agirlik_pct": 20,
+            "upside_pct": 7.4
+          },
+          "atr_rr3": {
+            "fiyat": 33.67,
+            "agirlik_pct": 15,
+            "upside_pct": 10.7
+          },
+          "bollinger": {
+            "fiyat": 31.78,
+            "agirlik_pct": 10,
+            "upside_pct": 4.5
+          },
+          "analist": {
+            "fiyat": 42.76,
+            "agirlik_pct": 25,
+            "upside_pct": 40.6
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "ISMEN",
+      "isim": "Is Yatirim Menkul Degerler Anonim Sirketi",
+      "sektor": "Financial Services",
+      "fiyat": 24.84,
+      "degisim_1g": -2.36,
+      "degisim_1h": -1.04,
+      "degisim_6ay": -33.01,
+      "rsi_14": 47.23,
+      "stoch_k": 53.6,
+      "stoch_d": 67.2,
+      "macd": -0.3701,
+      "macd_sinyal": -0.5311,
+      "macd_hist": 0.161,
+      "sma_50": 24.93,
+      "sma_200": 26.22,
+      "bb_ust": 25.89,
+      "bb_orta": 24.93,
+      "bb_alt": 23.97,
+      "bb_pct": 0.453,
+      "atr": 0.6886,
+      "volatilite": 33.45,
+      "yillik_getiri": -72.65,
+      "obv_trend": "7428053",
+      "hacim_ort": 3910519,
+      "destek": 23.72,
+      "direnc": 25.72,
+      "fib": {
+        "0.0": 23.72,
+        "0.236": 25.39,
+        "0.382": 26.42,
+        "0.5": 27.26,
+        "0.618": 28.1,
+        "1.0": 30.8,
+        "1.272": 32.73,
+        "1.618": 35.18
+      },
+      "adx": 33.81,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 25.57,
+        "kijun": 26.19,
+        "senkou_a": 28.0,
+        "senkou_b": 31.4,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 31.4,
+        "bulut_alt": 28.0
+      },
+      "sar_deger": 24.51,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlari": [],
+      "fk_orani": 4.997988,
+      "pd_dd": 0.9513596,
+      "temettü_verimi": 1254.0,
+      "piyasa_degeri_m": 37260.0,
+      "roe": 15.4,
+      "roa": 4.6,
+      "borc_ozsermaye": 90.74,
+      "fcf_m": null,
+      "gelir_buyume_yoy": 19.9,
+      "sharpe": -3.43,
+      "max_drawdown": -36.54,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 39.7,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 32.73,
+            "agirlik_pct": 20,
+            "upside_pct": 31.8
+          },
+          "fib162": {
+            "fiyat": 35.18,
+            "agirlik_pct": 10,
+            "upside_pct": 41.6
+          },
+          "direnc": {
+            "fiyat": 25.72,
+            "agirlik_pct": 20,
+            "upside_pct": 3.5
+          },
+          "atr_rr3": {
+            "fiyat": 27.94,
+            "agirlik_pct": 15,
+            "upside_pct": 12.5
+          },
+          "bollinger": {
+            "fiyat": 25.89,
+            "agirlik_pct": 10,
+            "upside_pct": 4.2
+          },
+          "analist": {
+            "fiyat": 62.85,
+            "agirlik_pct": 25,
+            "upside_pct": 153.0
+          },
+          "fk_deger": {
+            "fiyat": 49.7,
+            "agirlik_pct": 20,
+            "upside_pct": 100.1
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "GESAN",
+      "isim": "Girisim Elektrik Sanayi Taahhüt ve Ticaret A.S.",
+      "sektor": "Industrials",
+      "fiyat": 24.9,
+      "degisim_1g": -5.32,
+      "degisim_1h": -2.96,
+      "degisim_6ay": -69.84,
+      "rsi_14": 16.83,
+      "stoch_k": 0.52,
+      "stoch_d": 7.38,
+      "macd": -2.1494,
+      "macd_sinyal": -2.0901,
+      "macd_hist": -0.0593,
+      "sma_50": 28.4,
+      "sma_200": 31.48,
+      "bb_ust": 32.83,
+      "bb_orta": 28.4,
+      "bb_alt": 23.96,
+      "bb_pct": 0.106,
+      "atr": 1.4443,
+      "volatilite": 70.01,
+      "yillik_getiri": -208.45,
+      "obv_trend": "-10707378",
+      "hacim_ort": 8517049,
+      "destek": 24.9,
+      "direnc": 31.68,
+      "fib": {
+        "0.0": 24.9,
+        "0.236": 29.8,
+        "0.382": 32.84,
+        "0.5": 35.29,
+        "0.618": 37.74,
+        "1.0": 45.68,
+        "1.272": 51.33,
+        "1.618": 58.52
+      },
+      "adx": 56.97,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 27.27,
+        "kijun": 31.03,
+        "senkou_a": 36.45,
+        "senkou_b": 49.48,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 49.48,
+        "bulut_alt": 36.45
+      },
+      "sar_deger": 27.1,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 9.7265625,
+      "pd_dd": 0.6312267,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 11454.0,
+      "roe": 6.4,
+      "roa": 6.5,
+      "borc_ozsermaye": 32.59,
+      "fcf_m": -9169.0,
+      "gelir_buyume_yoy": 15.5,
+      "sharpe": -3.58,
+      "max_drawdown": -73.4,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 40.6,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 51.33,
+            "agirlik_pct": 20,
+            "upside_pct": 106.1
+          },
+          "fib162": {
+            "fiyat": 58.52,
+            "agirlik_pct": 10,
+            "upside_pct": 135.0
+          },
+          "direnc": {
+            "fiyat": 31.68,
+            "agirlik_pct": 20,
+            "upside_pct": 27.2
+          },
+          "atr_rr3": {
+            "fiyat": 31.4,
+            "agirlik_pct": 15,
+            "upside_pct": 26.1
+          },
+          "bollinger": {
+            "fiyat": 32.83,
+            "agirlik_pct": 10,
+            "upside_pct": 31.8
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "AKBNK",
+      "isim": "Akbank T.A.S.",
+      "sektor": "Financial Services",
+      "fiyat": 57.6,
+      "degisim_1g": -2.12,
+      "degisim_1h": 4.35,
+      "degisim_6ay": -29.76,
+      "rsi_14": 37.19,
+      "stoch_k": 41.94,
+      "stoch_d": 45.7,
+      "macd": -1.9729,
+      "macd_sinyal": -2.3791,
+      "macd_hist": 0.4062,
+      "sma_50": 57.85,
+      "sma_200": 63.18,
+      "bb_ust": 61.56,
+      "bb_orta": 57.85,
+      "bb_alt": 54.14,
+      "bb_pct": 0.466,
+      "atr": 1.7071,
+      "volatilite": 36.1,
+      "yillik_getiri": -62.48,
+      "obv_trend": "-344155810",
+      "hacim_ort": 124065822,
+      "destek": 55.2,
+      "direnc": 60.7,
+      "fib": {
+        "0.0": 55.2,
+        "0.236": 58.92,
+        "0.382": 61.22,
+        "0.5": 63.07,
+        "0.618": 64.93,
+        "1.0": 70.95,
+        "1.272": 75.23,
+        "1.618": 80.68
+      },
+      "adx": 48.32,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 57.85,
+        "kijun": 63.32,
+        "senkou_a": 68.66,
+        "senkou_b": 69.73,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 69.73,
+        "bulut_alt": 68.66
+      },
+      "sar_deger": 55.38,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 4.6601944,
+      "pd_dd": 0.91005325,
+      "temettü_verimi": 386.0,
+      "piyasa_degeri_m": 299520.0,
+      "roe": 21.1,
+      "roa": 1.7,
+      "borc_ozsermaye": null,
+      "fcf_m": null,
+      "gelir_buyume_yoy": 19.5,
+      "sharpe": -2.89,
+      "max_drawdown": -32.68,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 81.51,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 75.23,
+            "agirlik_pct": 20,
+            "upside_pct": 30.6
+          },
+          "fib162": {
+            "fiyat": 80.68,
+            "agirlik_pct": 10,
+            "upside_pct": 40.1
+          },
+          "direnc": {
+            "fiyat": 60.7,
+            "agirlik_pct": 20,
+            "upside_pct": 5.4
+          },
+          "atr_rr3": {
+            "fiyat": 65.28,
+            "agirlik_pct": 15,
+            "upside_pct": 13.3
+          },
+          "bollinger": {
+            "fiyat": 61.56,
+            "agirlik_pct": 10,
+            "upside_pct": 6.9
+          },
+          "analist": {
+            "fiyat": 87.54,
+            "agirlik_pct": 25,
+            "upside_pct": 52.0
+          },
+          "fk_deger": {
+            "fiyat": 123.6,
+            "agirlik_pct": 20,
+            "upside_pct": 114.6
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "GARAN",
+      "isim": "Turkiye Garanti Bankasi A.S.",
+      "sektor": "Financial Services",
+      "fiyat": 139.9,
+      "degisim_1g": -0.64,
+      "degisim_1h": 2.79,
+      "degisim_6ay": -2.64,
+      "rsi_14": 41.14,
+      "stoch_k": 62.0,
+      "stoch_d": 63.39,
+      "macd": -0.3081,
+      "macd_sinyal": -0.3959,
+      "macd_hist": 0.0878,
+      "sma_50": 138.82,
+      "sma_200": 138.77,
+      "bb_ust": 142.38,
+      "bb_orta": 138.82,
+      "bb_alt": 135.26,
+      "bb_pct": 0.652,
+      "atr": 3.4857,
+      "volatilite": 32.58,
+      "yillik_getiri": -0.03,
+      "obv_trend": "-29545004",
+      "hacim_ort": 24975920,
+      "destek": 136.1,
+      "direnc": 143.0,
+      "fib": {
+        "0.0": 122.9,
+        "0.236": 130.57,
+        "0.382": 135.31,
+        "0.5": 139.15,
+        "0.618": 142.98,
+        "1.0": 155.4,
+        "1.272": 164.24,
+        "1.618": 175.48
+      },
+      "adx": 28.57,
+      "golden_cross_durum": "SMA20_USTUNDE",
+      "ichimoku": {
+        "tenkan": 140.75,
+        "kijun": 144.9,
+        "senkou_a": 145.35,
+        "senkou_b": 142.05,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 145.35,
+        "bulut_alt": 142.05
+      },
+      "sar_deger": 134.84,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "NEG_IRAKSAMA",
+      "macd_iraksama": "NEG_IRAKSAMA",
+      "obv_iraksama": "NEG_IRAKSAMA",
+      "mum_formasyonlari": [
+        "BEARISH_ENGULFING(SAT)"
+      ],
+      "fk_orani": 4.8324695,
+      "pd_dd": 1.1314651,
+      "temettü_verimi": 377.0,
+      "piyasa_degeri_m": 587580.0,
+      "roe": 26.7,
+      "roa": 2.5,
+      "borc_ozsermaye": null,
+      "fcf_m": null,
+      "gelir_buyume_yoy": 21.7,
+      "sharpe": -1.29,
+      "max_drawdown": -15.87,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 183.63,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 164.24,
+            "agirlik_pct": 20,
+            "upside_pct": 17.4
+          },
+          "fib162": {
+            "fiyat": 175.48,
+            "agirlik_pct": 10,
+            "upside_pct": 25.4
+          },
+          "direnc": {
+            "fiyat": 143.0,
+            "agirlik_pct": 20,
+            "upside_pct": 2.2
+          },
+          "atr_rr3": {
+            "fiyat": 155.59,
+            "agirlik_pct": 15,
+            "upside_pct": 11.2
+          },
+          "bollinger": {
+            "fiyat": 142.38,
+            "agirlik_pct": 10,
+            "upside_pct": 1.8
+          },
+          "analist": {
+            "fiyat": 183.54,
+            "agirlik_pct": 25,
+            "upside_pct": 31.2
+          },
+          "fk_deger": {
+            "fiyat": 289.5,
+            "agirlik_pct": 20,
+            "upside_pct": 106.9
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "TRENJ",
+      "isim": "TR Dogal Enerji Kaynaklari Arastirma ve Üretim A.S.",
+      "sektor": "Basic Materials",
+      "fiyat": 66.75,
+      "degisim_1g": -3.47,
+      "degisim_1h": -2.98,
+      "degisim_6ay": -26.97,
+      "rsi_14": 37.06,
+      "stoch_k": 7.56,
+      "stoch_d": 10.68,
+      "macd": -1.975,
+      "macd_sinyal": -1.9671,
+      "macd_hist": -0.0079,
+      "sma_50": 70.18,
+      "sma_200": 74.81,
+      "bb_ust": 75.72,
+      "bb_orta": 70.18,
+      "bb_alt": 64.64,
+      "bb_pct": 0.19,
+      "atr": 3.1607,
+      "volatilite": 55.34,
+      "yillik_getiri": -46.12,
+      "obv_trend": "925318",
+      "hacim_ort": 1104395,
+      "destek": 64.05,
+      "direnc": 73.95,
+      "fib": {
+        "0.0": 64.05,
+        "0.236": 72.91,
+        "0.382": 78.39,
+        "0.5": 82.83,
+        "0.618": 87.26,
+        "1.0": 101.6,
+        "1.272": 111.81,
+        "1.618": 124.81
+      },
+      "adx": 27.51,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 71.75,
+        "kijun": 73.35,
+        "senkou_a": 82.15,
+        "senkou_b": 92.92,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 92.92,
+        "bulut_alt": 82.15
+      },
+      "sar_deger": 74.41,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 9.549356,
+      "pd_dd": 1.0383611,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 17341.0,
+      "roe": 5.8,
+      "roa": 7.0,
+      "borc_ozsermaye": 0.66,
+      "fcf_m": 1131.0,
+      "gelir_buyume_yoy": 18.8,
+      "sharpe": -1.59,
+      "max_drawdown": -42.04,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 124.03,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 111.81,
+            "agirlik_pct": 20,
+            "upside_pct": 67.5
+          },
+          "fib162": {
+            "fiyat": 124.81,
+            "agirlik_pct": 10,
+            "upside_pct": 87.0
+          },
+          "direnc": {
+            "fiyat": 73.95,
+            "agirlik_pct": 20,
+            "upside_pct": 10.8
+          },
+          "atr_rr3": {
+            "fiyat": 80.97,
+            "agirlik_pct": 15,
+            "upside_pct": 21.3
+          },
+          "bollinger": {
+            "fiyat": 75.72,
+            "agirlik_pct": 10,
+            "upside_pct": 13.4
+          },
+          "analist": {
+            "fiyat": 218.7,
+            "agirlik_pct": 25,
+            "upside_pct": 227.6
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "GRSEL",
+      "isim": "Gür-Sel Turizm Tasimacilik ve Servis Ticaret A.S.",
+      "sektor": "Industrials",
+      "fiyat": 210.9,
+      "degisim_1g": -2.13,
+      "degisim_1h": 5.29,
+      "degisim_6ay": -30.85,
+      "rsi_14": 31.83,
+      "stoch_k": 36.87,
+      "stoch_d": 39.17,
+      "macd": -9.9807,
+      "macd_sinyal": -11.2698,
+      "macd_hist": 1.2891,
+      "sma_50": 218.59,
+      "sma_200": 242.68,
+      "bb_ust": 242.39,
+      "bb_orta": 218.59,
+      "bb_alt": 194.8,
+      "bb_pct": 0.338,
+      "atr": 10.3643,
+      "volatilite": 40.96,
+      "yillik_getiri": -63.75,
+      "obv_trend": "57470",
+      "hacim_ort": 220060,
+      "destek": 200.3,
+      "direnc": 241.0,
+      "fib": {
+        "0.0": 200.3,
+        "0.236": 221.47,
+        "0.382": 234.57,
+        "0.5": 245.15,
+        "0.618": 255.73,
+        "1.0": 290.0,
+        "1.272": 314.4,
+        "1.618": 345.43
+      },
+      "adx": 40.51,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 215.8,
+        "kijun": 232.68,
+        "senkou_a": 273.08,
+        "senkou_b": 279.78,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 279.78,
+        "bulut_alt": 273.08
+      },
+      "sar_deger": 198.6,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlari": [
+        "DOJI(KARARSIZ)"
+      ],
+      "fk_orani": 10.88797,
+      "pd_dd": 1.4132737,
+      "temettü_verimi": 68.0,
+      "piyasa_degeri_m": 21512.0,
+      "roe": 23.9,
+      "roa": 13.0,
+      "borc_ozsermaye": 4.35,
+      "fcf_m": -711.0,
+      "gelir_buyume_yoy": 6.8,
+      "sharpe": -2.58,
+      "max_drawdown": -44.82,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 308.33,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 314.4,
+            "agirlik_pct": 20,
+            "upside_pct": 49.1
+          },
+          "fib162": {
+            "fiyat": 345.43,
+            "agirlik_pct": 10,
+            "upside_pct": 63.8
+          },
+          "direnc": {
+            "fiyat": 241.0,
+            "agirlik_pct": 20,
+            "upside_pct": 14.3
+          },
+          "atr_rr3": {
+            "fiyat": 257.54,
+            "agirlik_pct": 15,
+            "upside_pct": 22.1
+          },
+          "bollinger": {
+            "fiyat": 242.39,
+            "agirlik_pct": 10,
+            "upside_pct": 14.9
+          },
+          "analist": {
+            "fiyat": 399.33,
+            "agirlik_pct": 25,
+            "upside_pct": 89.3
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "AEFES",
+      "isim": "Anadolu Efes Biracilik ve Malt Sanayii Anonim Sirketi",
+      "sektor": "Consumer Defensive",
+      "fiyat": 14.21,
+      "degisim_1g": -4.95,
+      "degisim_1h": -5.71,
+      "degisim_6ay": -31.89,
+      "rsi_14": 34.63,
+      "stoch_k": 0.0,
+      "stoch_d": 22.86,
+      "macd": -0.349,
+      "macd_sinyal": -0.3455,
+      "macd_hist": -0.0035,
+      "sma_50": 15.1,
+      "sma_200": 16.02,
+      "bb_ust": 15.76,
+      "bb_orta": 15.1,
+      "bb_alt": 14.44,
+      "bb_pct": -0.176,
+      "atr": 0.4607,
+      "volatilite": 35.41,
+      "yillik_getiri": -68.66,
+      "obv_trend": "-10691189",
+      "hacim_ort": 30708428,
+      "destek": 14.21,
+      "direnc": 15.56,
+      "fib": {
+        "0.0": 14.21,
+        "0.236": 15.26,
+        "0.382": 15.91,
+        "0.5": 16.44,
+        "0.618": 16.97,
+        "1.0": 18.67,
+        "1.272": 19.88,
+        "1.618": 21.43
+      },
+      "adx": 33.98,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 15.32,
+        "kijun": 15.78,
+        "senkou_a": 17.14,
+        "senkou_b": 17.85,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 17.85,
+        "bulut_alt": 17.14
+      },
+      "sar_deger": 15.7,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "fk_orani": 8.937107,
+      "pd_dd": 0.58393264,
+      "temettü_verimi": 225.0,
+      "piyasa_degeri_m": 84138.0,
+      "roe": 5.9,
+      "roa": 3.6,
+      "borc_ozsermaye": 36.43,
+      "fcf_m": 16612.0,
+      "gelir_buyume_yoy": -0.6,
+      "sharpe": -3.13,
+      "max_drawdown": -35.5,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 20.26,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 19.88,
+            "agirlik_pct": 20,
+            "upside_pct": 39.9
+          },
+          "fib162": {
+            "fiyat": 21.43,
+            "agirlik_pct": 10,
+            "upside_pct": 50.8
+          },
+          "direnc": {
+            "fiyat": 15.56,
+            "agirlik_pct": 20,
+            "upside_pct": 9.5
+          },
+          "atr_rr3": {
+            "fiyat": 16.28,
+            "agirlik_pct": 15,
+            "upside_pct": 14.6
+          },
+          "bollinger": {
+            "fiyat": 15.76,
+            "agirlik_pct": 10,
+            "upside_pct": 10.9
+          },
+          "analist": {
+            "fiyat": 26.42,
+            "agirlik_pct": 25,
+            "upside_pct": 85.9
+          },
+          "fk_deger": {
+            "fiyat": 22.26,
+            "agirlik_pct": 20,
+            "upside_pct": 56.7
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "HALKB",
+      "isim": "Türkiye Halk Bankasi A.S.",
+      "sektor": "Financial Services",
+      "fiyat": 36.78,
+      "degisim_1g": 1.49,
+      "degisim_1h": 3.2,
+      "degisim_6ay": -21.48,
+      "rsi_14": 43.39,
+      "stoch_k": 58.06,
+      "stoch_d": 37.1,
+      "macd": -1.0957,
+      "macd_sinyal": -1.2706,
+      "macd_hist": 0.1749,
+      "sma_50": 36.55,
+      "sma_200": 39.64,
+      "bb_ust": 38.35,
+      "bb_orta": 36.55,
+      "bb_alt": 34.75,
+      "bb_pct": 0.563,
+      "atr": 1.33,
+      "volatilite": 54.09,
+      "yillik_getiri": -32.87,
+      "obv_trend": "30972247",
+      "hacim_ort": 17161133,
+      "destek": 34.98,
+      "direnc": 37.92,
+      "fib": {
+        "0.0": 34.98,
+        "0.236": 37.4,
+        "0.382": 38.9,
+        "0.5": 40.11,
+        "0.618": 41.32,
+        "1.0": 45.24,
+        "1.272": 48.03,
+        "1.618": 51.58
+      },
+      "adx": 46.88,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 36.72,
+        "kijun": 38.38,
+        "senkou_a": 42.84,
+        "senkou_b": 47.55,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 47.55,
+        "bulut_alt": 42.84
+      },
+      "sar_deger": 37.79,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "POZ_IRAKSAMA",
+      "mum_formasyonlari": [
+        "BULLISH_ENGULFING(AL)"
+      ],
+      "fk_orani": 8.04814,
+      "pd_dd": 1.0792887,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 264256.0,
+      "roe": 15.3,
+      "roa": 0.7,
+      "borc_ozsermaye": null,
+      "fcf_m": null,
+      "gelir_buyume_yoy": 68.1,
+      "sharpe": -1.38,
+      "max_drawdown": -35.64,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 43.4,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 48.03,
+            "agirlik_pct": 20,
+            "upside_pct": 30.6
+          },
+          "fib162": {
+            "fiyat": 51.58,
+            "agirlik_pct": 10,
+            "upside_pct": 40.2
+          },
+          "direnc": {
+            "fiyat": 37.92,
+            "agirlik_pct": 20,
+            "upside_pct": 3.1
+          },
+          "atr_rr3": {
+            "fiyat": 42.76,
+            "agirlik_pct": 15,
+            "upside_pct": 16.3
+          },
+          "bollinger": {
+            "fiyat": 38.35,
+            "agirlik_pct": 10,
+            "upside_pct": 4.3
+          },
+          "analist": {
+            "fiyat": 43.2,
+            "agirlik_pct": 25,
+            "upside_pct": 17.5
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "BRYAT",
+      "isim": "Borusan Yatirim ve Pazarlama A.S.",
+      "sektor": "Basic Materials",
+      "fiyat": 1137.0,
+      "degisim_1g": -3.56,
+      "degisim_1h": -2.74,
+      "degisim_6ay": -42.37,
+      "rsi_14": 43.36,
+      "stoch_k": 32.05,
+      "stoch_d": 51.07,
+      "macd": -12.4083,
+      "macd_sinyal": -20.0855,
+      "macd_hist": 7.6772,
+      "sma_50": 1154.85,
+      "sma_200": 1209.28,
+      "bb_ust": 1224.39,
+      "bb_orta": 1154.85,
+      "bb_alt": 1085.31,
+      "bb_pct": 0.372,
+      "atr": 48.8571,
+      "volatilite": 40.7,
+      "yillik_getiri": -99.32,
+      "obv_trend": "79737",
+      "hacim_ort": 46239,
+      "destek": 1104.0,
+      "direnc": 1222.0,
+      "fib": {
+        "0.0": 1104.0,
+        "0.236": 1204.54,
+        "0.382": 1266.73,
+        "0.5": 1317.0,
+        "0.618": 1367.27,
+        "1.0": 1530.0,
+        "1.272": 1645.87,
+        "1.618": 1793.27
+      },
+      "adx": 27.49,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 1212.0,
+        "kijun": 1186.5,
+        "senkou_a": 1324.5,
+        "senkou_b": 1484.0,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "YUKARI",
+        "bulut_ust": 1484.0,
+        "bulut_alt": 1324.5
+      },
+      "sar_deger": 1125.11,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "fk_orani": 6.8963428,
+      "pd_dd": 0.91994536,
+      "temettü_verimi": 1403.0,
+      "piyasa_degeri_m": 31310.0,
+      "roe": 12.7,
+      "roa": 7.6,
+      "borc_ozsermaye": null,
+      "fcf_m": 3627.0,
+      "gelir_buyume_yoy": null,
+      "sharpe": -3.47,
+      "max_drawdown": -44.04,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 1438.49,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 1645.87,
+            "agirlik_pct": 20,
+            "upside_pct": 44.8
+          },
+          "fib162": {
+            "fiyat": 1793.27,
+            "agirlik_pct": 10,
+            "upside_pct": 57.7
+          },
+          "direnc": {
+            "fiyat": 1222.0,
+            "agirlik_pct": 20,
+            "upside_pct": 7.5
+          },
+          "atr_rr3": {
+            "fiyat": 1356.86,
+            "agirlik_pct": 15,
+            "upside_pct": 19.3
+          },
+          "bollinger": {
+            "fiyat": 1224.39,
+            "agirlik_pct": 10,
+            "upside_pct": 7.7
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 30.0
+    },
+    {
+      "ticker": "TUPRS",
+      "isim": "Türkiye Petrol Rafinerileri A.S.",
+      "sektor": "Energy",
+      "fiyat": 351.0,
+      "degisim_1g": 0.0,
+      "degisim_1h": 8.08,
+      "degisim_6ay": 61.89,
+      "rsi_14": 49.41,
+      "stoch_k": 91.5,
+      "stoch_d": 85.92,
+      "macd": -0.2903,
+      "macd_sinyal": -3.7704,
+      "macd_hist": 3.4801,
+      "sma_50": 333.04,
+      "sma_200": 343.54,
+      "bb_ust": 355.52,
+      "bb_orta": 333.04,
+      "bb_alt": 310.56,
+      "bb_pct": 0.9,
+      "atr": 11.5536,
+      "volatilite": 41.83,
+      "yillik_getiri": 102.95,
+      "obv_trend": "110841695",
+      "hacim_ort": 19070931,
+      "destek": 317.5,
+      "direnc": 352.25,
+      "fib": {
+        "0.0": 317.5,
+        "0.236": 335.14,
+        "0.382": 346.05,
+        "0.5": 354.88,
+        "0.618": 363.7,
+        "1.0": 392.25,
+        "1.272": 412.58,
+        "1.618": 438.45
+      },
+      "adx": 9.93,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 339.88,
+        "kijun": 338.88,
+        "senkou_a": 358.88,
+        "senkou_b": 377.14,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "YUKARI",
+        "bulut_ust": 377.14,
+        "bulut_alt": 358.88
+      },
+      "sar_deger": 316.76,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 5.2435017,
+      "pd_dd": 1.2934036,
+      "temettü_verimi": 388.0,
+      "piyasa_degeri_m": 676305.0,
+      "roe": 28.1,
+      "roa": 12.8,
+      "borc_ozsermaye": 9.77,
+      "fcf_m": 135143.0,
+      "gelir_buyume_yoy": 65.7,
+      "sharpe": 1.46,
+      "max_drawdown": -22.54,
+      "kelly_f": 0.25,
+      "hedef_analiz": {
+        "hedef": 439.22,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 412.58,
+            "agirlik_pct": 20,
+            "upside_pct": 17.5
+          },
+          "fib162": {
+            "fiyat": 438.45,
+            "agirlik_pct": 10,
+            "upside_pct": 24.9
+          },
+          "direnc": {
+            "fiyat": 352.25,
+            "agirlik_pct": 20,
+            "upside_pct": 0.4
+          },
+          "atr_rr3": {
+            "fiyat": 402.99,
+            "agirlik_pct": 15,
+            "upside_pct": 14.8
+          },
+          "bollinger": {
+            "fiyat": 355.52,
+            "agirlik_pct": 10,
+            "upside_pct": 1.3
+          },
+          "analist": {
+            "fiyat": 401.47,
+            "agirlik_pct": 25,
+            "upside_pct": 14.4
+          },
+          "fk_deger": {
+            "fiyat": 669.4,
+            "agirlik_pct": 20,
+            "upside_pct": 90.7
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "OYAKC",
+      "isim": "OYAK Çimento Fabrikalari A.S.",
+      "sektor": "Basic Materials",
+      "fiyat": 16.98,
+      "degisim_1g": -3.25,
+      "degisim_1h": -2.02,
+      "degisim_6ay": -19.35,
+      "rsi_14": 39.07,
+      "stoch_k": 29.32,
+      "stoch_d": 50.2,
+      "macd": -0.2598,
+      "macd_sinyal": -0.3311,
+      "macd_hist": 0.0713,
+      "sma_50": 17.4,
+      "sma_200": 18.09,
+      "bb_ust": 18.42,
+      "bb_orta": 17.4,
+      "bb_alt": 16.38,
+      "bb_pct": 0.295,
+      "atr": 0.5897,
+      "volatilite": 34.96,
+      "yillik_getiri": -35.87,
+      "obv_trend": "-7978188",
+      "hacim_ort": 9245242,
+      "destek": 16.53,
+      "direnc": 18.42,
+      "fib": {
+        "0.0": 16.53,
+        "0.236": 17.48,
+        "0.382": 18.07,
+        "0.5": 18.55,
+        "0.618": 19.02,
+        "1.0": 20.57,
+        "1.272": 21.67,
+        "1.618": 23.06
+      },
+      "adx": 33.26,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 17.6,
+        "kijun": 18.07,
+        "senkou_a": 19.09,
+        "senkou_b": 19.9,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 19.9,
+        "bulut_alt": 19.09
+      },
+      "sar_deger": 16.56,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "POZ_IRAKSAMA",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [
+        "THREE_BLACK_CROWS(GUCLU_SAT)"
+      ],
+      "fk_orani": 12.1285715,
+      "pd_dd": 0.98945284,
+      "temettü_verimi": 283.0,
+      "piyasa_degeri_m": 82551.0,
+      "roe": 6.5,
+      "roa": 6.2,
+      "borc_ozsermaye": 2.18,
+      "fcf_m": -4787.0,
+      "gelir_buyume_yoy": -11.1,
+      "sharpe": -2.23,
+      "max_drawdown": -26.44,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 23.42,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 21.67,
+            "agirlik_pct": 20,
+            "upside_pct": 27.6
+          },
+          "fib162": {
+            "fiyat": 23.06,
+            "agirlik_pct": 10,
+            "upside_pct": 35.8
+          },
+          "direnc": {
+            "fiyat": 18.42,
+            "agirlik_pct": 20,
+            "upside_pct": 8.5
+          },
+          "atr_rr3": {
+            "fiyat": 19.63,
+            "agirlik_pct": 15,
+            "upside_pct": 15.6
+          },
+          "bollinger": {
+            "fiyat": 18.42,
+            "agirlik_pct": 10,
+            "upside_pct": 8.5
+          },
+          "analist": {
+            "fiyat": 33.22,
+            "agirlik_pct": 25,
+            "upside_pct": 95.6
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "KRDMD",
+      "isim": "Kardemir Karabük Demir Çelik Sanayi Ve Ticaret A.S.",
+      "sektor": "Basic Materials",
+      "fiyat": 34.42,
+      "degisim_1g": -2.55,
+      "degisim_1h": -0.52,
+      "degisim_6ay": -16.7,
+      "rsi_14": 34.28,
+      "stoch_k": 15.79,
+      "stoch_d": 29.37,
+      "macd": -0.7916,
+      "macd_sinyal": -0.8774,
+      "macd_hist": 0.0858,
+      "sma_50": 35.42,
+      "sma_200": 37.5,
+      "bb_ust": 37.13,
+      "bb_orta": 35.42,
+      "bb_alt": 33.72,
+      "bb_pct": 0.206,
+      "atr": 1.0886,
+      "volatilite": 46.77,
+      "yillik_getiri": -24.81,
+      "obv_trend": "3531409",
+      "hacim_ort": 30994209,
+      "destek": 34.12,
+      "direnc": 37.34,
+      "fib": {
+        "0.0": 34.12,
+        "0.236": 36.73,
+        "0.382": 38.34,
+        "0.5": 39.65,
+        "0.618": 40.96,
+        "1.0": 45.18,
+        "1.272": 48.19,
+        "1.618": 52.02
+      },
+      "adx": 29.78,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 35.92,
+        "kijun": 37.01,
+        "senkou_a": 39.75,
+        "senkou_b": 42.43,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 42.43,
+        "bulut_alt": 39.75
+      },
+      "sar_deger": 36.25,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 6.7095513,
+      "pd_dd": 0.34210628,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 39239.0,
+      "roe": 6.9,
+      "roa": 2.2,
+      "borc_ozsermaye": 4.34,
+      "fcf_m": 7013.0,
+      "gelir_buyume_yoy": 1.5,
+      "sharpe": -1.43,
+      "max_drawdown": -28.14,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 45.05,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 48.19,
+            "agirlik_pct": 20,
+            "upside_pct": 40.0
+          },
+          "fib162": {
+            "fiyat": 52.02,
+            "agirlik_pct": 10,
+            "upside_pct": 51.1
+          },
+          "direnc": {
+            "fiyat": 37.34,
+            "agirlik_pct": 20,
+            "upside_pct": 8.5
+          },
+          "atr_rr3": {
+            "fiyat": 39.32,
+            "agirlik_pct": 15,
+            "upside_pct": 14.2
+          },
+          "bollinger": {
+            "fiyat": 37.13,
+            "agirlik_pct": 10,
+            "upside_pct": 7.9
+          },
+          "analist": {
+            "fiyat": 52.51,
+            "agirlik_pct": 25,
+            "upside_pct": 52.6
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "GRTHO",
+      "isim": "GRAINTURK Holding A.S.",
+      "sektor": "Consumer Defensive",
+      "fiyat": 54.7,
+      "degisim_1g": -4.54,
+      "degisim_1h": -3.19,
+      "degisim_6ay": -78.65,
+      "rsi_14": 30.92,
+      "stoch_k": 7.91,
+      "stoch_d": 24.18,
+      "macd": -4.3845,
+      "macd_sinyal": -5.056,
+      "macd_hist": 0.6715,
+      "sma_50": 58.12,
+      "sma_200": 66.08,
+      "bb_ust": 64.22,
+      "bb_orta": 58.12,
+      "bb_alt": 52.02,
+      "bb_pct": 0.219,
+      "atr": 4.1464,
+      "volatilite": 85.42,
+      "yillik_getiri": -263.11,
+      "obv_trend": "-200594",
+      "hacim_ort": 2019126,
+      "destek": 52.1,
+      "direnc": 63.1,
+      "fib": {
+        "0.0": 52.1,
+        "0.236": 69.85,
+        "0.382": 80.83,
+        "0.5": 89.7,
+        "0.618": 98.57,
+        "1.0": 127.3,
+        "1.272": 147.75,
+        "1.618": 173.77
+      },
+      "adx": 24.39,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 61.07,
+        "kijun": 72.73,
+        "senkou_a": 85.21,
+        "senkou_b": 148.88,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 148.88,
+        "bulut_alt": 85.21
+      },
+      "sar_deger": 53.64,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 13.539604,
+      "pd_dd": 0.64699274,
+      "temettü_verimi": 158.0,
+      "piyasa_degeri_m": 6761.0,
+      "roe": 2.5,
+      "roa": 1.8,
+      "borc_ozsermaye": 8.42,
+      "fcf_m": -1447.0,
+      "gelir_buyume_yoy": -18.4,
+      "sharpe": -3.57,
+      "max_drawdown": -79.67,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 102.63,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 147.75,
+            "agirlik_pct": 20,
+            "upside_pct": 170.1
+          },
+          "fib162": {
+            "fiyat": 173.77,
+            "agirlik_pct": 10,
+            "upside_pct": 217.7
+          },
+          "direnc": {
+            "fiyat": 63.1,
+            "agirlik_pct": 20,
+            "upside_pct": 15.4
+          },
+          "atr_rr3": {
+            "fiyat": 73.36,
+            "agirlik_pct": 15,
+            "upside_pct": 34.1
+          },
+          "bollinger": {
+            "fiyat": 64.22,
+            "agirlik_pct": 10,
+            "upside_pct": 17.4
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "YEOTK",
+      "isim": "Yeo Teknoloji Enerji Ve Endustri Anonim Sirketi",
+      "sektor": "Industrials",
+      "fiyat": 22.84,
+      "degisim_1g": -5.39,
+      "degisim_1h": 4.2,
+      "degisim_6ay": -50.56,
+      "rsi_14": 34.22,
+      "stoch_k": 31.06,
+      "stoch_d": 32.7,
+      "macd": -0.8434,
+      "macd_sinyal": -0.7816,
+      "macd_hist": -0.0617,
+      "sma_50": 24.0,
+      "sma_200": 24.7,
+      "bb_ust": 26.81,
+      "bb_orta": 24.0,
+      "bb_alt": 21.2,
+      "bb_pct": 0.293,
+      "atr": 1.2743,
+      "volatilite": 69.77,
+      "yillik_getiri": -113.21,
+      "obv_trend": "-49521861",
+      "hacim_ort": 11739392,
+      "destek": 21.52,
+      "direnc": 26.3,
+      "fib": {
+        "0.0": 21.28,
+        "0.236": 23.31,
+        "0.382": 24.57,
+        "0.5": 25.59,
+        "0.618": 26.61,
+        "1.0": 29.9,
+        "1.272": 32.24,
+        "1.618": 35.23
+      },
+      "adx": 30.9,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 23.19,
+        "kijun": 25.17,
+        "senkou_a": 26.18,
+        "senkou_b": 29.14,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 29.14,
+        "bulut_alt": 26.18
+      },
+      "sar_deger": 21.26,
+      "sar_yon": "YUKARI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 8.275362,
+      "pd_dd": 2.9225848,
+      "temettü_verimi": null,
+      "piyasa_degeri_m": 18957.0,
+      "roe": 46.4,
+      "roa": 11.2,
+      "borc_ozsermaye": 104.63,
+      "fcf_m": -2197.0,
+      "gelir_buyume_yoy": 17.7,
+      "sharpe": -2.22,
+      "max_drawdown": -53.93,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 30.34,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 32.24,
+            "agirlik_pct": 20,
+            "upside_pct": 41.2
+          },
+          "fib162": {
+            "fiyat": 35.23,
+            "agirlik_pct": 10,
+            "upside_pct": 54.2
+          },
+          "direnc": {
+            "fiyat": 26.3,
+            "agirlik_pct": 20,
+            "upside_pct": 15.1
+          },
+          "atr_rr3": {
+            "fiyat": 28.57,
+            "agirlik_pct": 15,
+            "upside_pct": 25.1
+          },
+          "bollinger": {
+            "fiyat": 26.81,
+            "agirlik_pct": 10,
+            "upside_pct": 17.4
+          },
+          "fk_deger": {
+            "fiyat": 33.12,
+            "agirlik_pct": 20,
+            "upside_pct": 45.0
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "CCOLA",
+      "isim": "Coca-Cola Içecek Anonim Sirketi",
+      "sektor": "Consumer Defensive",
+      "fiyat": 76.05,
+      "degisim_1g": -1.87,
+      "degisim_1h": -4.28,
+      "degisim_6ay": -1.43,
+      "rsi_14": 34.21,
+      "stoch_k": 5.52,
+      "stoch_d": 27.84,
+      "macd": 0.1368,
+      "macd_sinyal": 0.4882,
+      "macd_hist": -0.3514,
+      "sma_50": 78.87,
+      "sma_200": 77.45,
+      "bb_ust": 83.84,
+      "bb_orta": 78.87,
+      "bb_alt": 73.9,
+      "bb_pct": 0.216,
+      "atr": 2.5607,
+      "volatilite": 37.55,
+      "yillik_getiri": 4.17,
+      "obv_trend": "5335290",
+      "hacim_ort": 4561118,
+      "destek": 73.6,
+      "direnc": 82.85,
+      "fib": {
+        "0.0": 70.25,
+        "0.236": 73.44,
+        "0.382": 75.41,
+        "0.5": 77.0,
+        "0.618": 78.59,
+        "1.0": 83.75,
+        "1.272": 87.42,
+        "1.618": 92.09
+      },
+      "adx": 19.15,
+      "golden_cross_durum": "SMA20_USTUNDE",
+      "ichimoku": {
+        "tenkan": 79.67,
+        "kijun": 79.97,
+        "senkou_a": 77.92,
+        "senkou_b": 78.7,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 78.7,
+        "bulut_alt": 77.92
+      },
+      "sar_deger": 83.75,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "NEG_IRAKSAMA",
+      "macd_iraksama": "YOK",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 9.470736,
+      "pd_dd": 2.00612,
+      "temettü_verimi": 178.0,
+      "piyasa_degeri_m": 212794.0,
+      "roe": 18.3,
+      "roa": 8.2,
+      "borc_ozsermaye": 45.1,
+      "fcf_m": 15137.0,
+      "gelir_buyume_yoy": 1.0,
+      "sharpe": -1.01,
+      "max_drawdown": -23.93,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 97.0,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 87.42,
+            "agirlik_pct": 20,
+            "upside_pct": 15.0
+          },
+          "fib162": {
+            "fiyat": 92.09,
+            "agirlik_pct": 10,
+            "upside_pct": 21.1
+          },
+          "direnc": {
+            "fiyat": 82.85,
+            "agirlik_pct": 20,
+            "upside_pct": 8.9
+          },
+          "atr_rr3": {
+            "fiyat": 87.57,
+            "agirlik_pct": 15,
+            "upside_pct": 15.1
+          },
+          "bollinger": {
+            "fiyat": 83.84,
+            "agirlik_pct": 10,
+            "upside_pct": 10.2
+          },
+          "analist": {
+            "fiyat": 116.52,
+            "agirlik_pct": 25,
+            "upside_pct": 53.2
+          },
+          "fk_deger": {
+            "fiyat": 112.42,
+            "agirlik_pct": 20,
+            "upside_pct": 47.8
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    },
+    {
+      "ticker": "GUBRF",
+      "isim": "Gübre Fabrikalari Türk Anonim Sirketi",
+      "sektor": "Basic Materials",
+      "fiyat": 261.5,
+      "degisim_1g": -3.51,
+      "degisim_1h": 1.95,
+      "degisim_6ay": -48.05,
+      "rsi_14": 32.25,
+      "stoch_k": 14.93,
+      "stoch_d": 28.05,
+      "macd": -8.8671,
+      "macd_sinyal": -9.3688,
+      "macd_hist": 0.5017,
+      "sma_50": 275.96,
+      "sma_200": 293.32,
+      "bb_ust": 295.51,
+      "bb_orta": 275.96,
+      "bb_alt": 256.41,
+      "bb_pct": 0.13,
+      "atr": 10.4821,
+      "volatilite": 54.98,
+      "yillik_getiri": -112.47,
+      "obv_trend": "-1322703",
+      "hacim_ort": 2792808,
+      "destek": 256.5,
+      "direnc": 289.5,
+      "fib": {
+        "0.0": 250.25,
+        "0.236": 289.16,
+        "0.382": 313.23,
+        "0.5": 332.68,
+        "0.618": 352.13,
+        "1.0": 415.11,
+        "1.272": 459.95,
+        "1.618": 516.99
+      },
+      "adx": 26.83,
+      "golden_cross_durum": "SMA20_ALTINDA",
+      "ichimoku": {
+        "tenkan": 276.62,
+        "kijun": 281.5,
+        "senkou_a": 321.59,
+        "senkou_b": 396.72,
+        "durum": "BULUT_ALTI",
+        "tenkan_kijun": "ASAGI",
+        "bulut_ust": 396.72,
+        "bulut_alt": 321.59
+      },
+      "sar_deger": 289.0,
+      "sar_yon": "ASAGI",
+      "rsi_iraksama": "YOK",
+      "macd_iraksama": "POZ_IRAKSAMA",
+      "obv_iraksama": "YOK",
+      "mum_formasyonlari": [],
+      "fk_orani": 9.56824,
+      "pd_dd": 2.0603855,
+      "temettü_verimi": 167.0,
+      "piyasa_degeri_m": 87341.0,
+      "roe": 19.1,
+      "roa": 9.2,
+      "borc_ozsermaye": 28.79,
+      "fcf_m": -13836.0,
+      "gelir_buyume_yoy": 17.7,
+      "sharpe": -2.81,
+      "max_drawdown": -50.58,
+      "kelly_f": 0.02,
+      "hedef_analiz": {
+        "hedef": 369.92,
+        "yontem": "agirlikli_konsensus",
+        "detay": {
+          "fib127": {
+            "fiyat": 459.95,
+            "agirlik_pct": 20,
+            "upside_pct": 75.9
+          },
+          "fib162": {
+            "fiyat": 516.99,
+            "agirlik_pct": 10,
+            "upside_pct": 97.7
+          },
+          "direnc": {
+            "fiyat": 289.5,
+            "agirlik_pct": 20,
+            "upside_pct": 10.7
+          },
+          "atr_rr3": {
+            "fiyat": 308.67,
+            "agirlik_pct": 15,
+            "upside_pct": 18.0
+          },
+          "bollinger": {
+            "fiyat": 295.51,
+            "agirlik_pct": 10,
+            "upside_pct": 13.0
+          }
+        }
+      },
+      "manipulasyon_skoru": 0.0,
+      "balon_skoru": 0.0
+    }
+  ],
+  "agent3": {
+    "piyasa_duyarliligi": "NOTR",
+    "kritik_gelismeler": [],
+    "hisse_sentiment": {},
+    "makro_riskler": [],
+    "firsatlar": []
+  },
+  "agent1": "",
+  "agent2": {
+    "kararlar": [],
+    "strateji": "Parse hatası",
+    "nakit_orani_pct": 100
+  },
+  "elinen": [
+    {
+      "ticker": "EUPWR",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "TABGD",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "GLRMK",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "CIMSA",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "GSRAY",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "MPARK",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "ISCTR",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "FROTO",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "AKSA",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "AKSEN",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "CWENE",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "ENJSA",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "TTKOM",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "MAVI",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "ULKER",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "GENIL",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "PASEU",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "ENERY",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "DSTKF",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "SKBNK",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "VESTL",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "REEDR",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "SOKM",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "SASA",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "TURSG",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "TSPOR",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "MIATK",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "TRALT",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "YKBNK",
+      "m": 0.0,
+      "b": 30.0
+    },
+    {
+      "ticker": "IZENR",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "OBAMS",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "TUKAS",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "BSOKE",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "BTCIM",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "KCAER",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "ANSGR",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "FENER",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "KONTR",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "TOASO",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "KLRHO",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "RALYH",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "HEKTS",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "TRMET",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "KTLEV",
+      "m": 8.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "TSKB",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "VAKBN",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "MAGEN",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "ODAS",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "TUREX",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "BALSU",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "ECILC",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "QUAGR",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "BRSAN",
+      "m": 10.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "PATEK",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "DOAS",
+      "m": 0.0,
+      "b": 20.0
+    },
+    {
+      "ticker": "ASTOR",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "CANTE",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "ZOREN",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "EGEEN",
+      "m": 20.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "TTRAK",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "ALTNY",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "DAPGM",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "OTKAR",
+      "m": 0.0,
+      "b": 15.0
+    },
+    {
+      "ticker": "KUYAS",
+      "m": 0.0,
+      "b": 0.0
+    },
+    {
+      "ticker": "EFOR",
+      "m": 0.0,
+      "b": 20.0
+    }
+  ],
+  "haberler": [
+    {
+      "baslik": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin rekabet gücünü zayıflatacaktır\" dedi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "DEİK'ten AB'ye \"Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme\" çağrısı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "DEİK Türkiye-Avrupa İş Konseyleri Koordinatör Başkanı Mehmet Ali Yalçındağ, Avrupa Birliği'nin (AB) transatlantik ilişkilerde ortaya koyduğu stratejik ortaklık anlayışını Türkiye ile ilişkilerinde de gözetmesini beklediklerini söyledi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında Türkiye'de dezenflasyonun hızlanacağını belirterek, \"Bununla birlikte finansal koşullar daha destekleyici hale gelecek.\" dedi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Ticaret Bakanı Bolat'tan Balkan ülkelerine \"ortak bir ekonomik gelecek inşa etme\" çağrısı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin Kuzey Makedonya hükümetiyle yakın işbirliği içinde çalışmaya hazır olduğunu belirterek, \"ortak bir ekonomik gelecek inşa etme\" çağrısı yaptı.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Ticaret Bakanı Bolat, Kuzey Makedonya Dışişleri ve Dış Ticaret Bakanı Mucunski ile görüştü",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Ticaret Bakanı Ömer Bolat, Kuzey Makedonya'nın başkenti Üsküp'teki temasları kapsamında, Kuzey Makedonya Dışişleri ve Dış Ticaret Bakanı Timço Mucunski ile bir araya geldi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Türkiye'nin arıcılık ve hayvancılık deneyimi Türk cumhuriyetlerine ve Doğu Avrupa'ya taşındı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "FAO Türkiye Temsilci Yardımcısı Selışık, Türkiye'nin arıcılık alanındaki deneyimini Moldova ve Ukrayna ile paylaştıklarını, Özbekistan ve Türkmenistan'da hayvancılık ile orman restorasyonu çalışmalarının işbirliklerinin gerçekleştirildiğini söyledi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Küresel ham çelik üretimi kasımda geçen yılın aynı ayına göre yüzde 2,4 azalarak 137,6 milyon ton oldu.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Sanayi ve Teknoloji Bakanı Kacır, Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatamayacağını belirterek, \"Made in Türkiye'yi kapsamayan Made in Europe eksik kalır.\" dedi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Türkiye'nin elektrik kurulu gücünde rüzgar ve güneşin payı yüzde 35'i aştı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Türkiye'nin rüzgar ve güneş enerjisinde toplam kurulu gücü kasım sonu itibarıyla 45 bin megavatı aşarken, bu iki kaynağın toplam elektrik kurulu gücündeki payı yüzde 35,4'e yükseldi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Kozmetik ihracatında hedef uzak pazarlarda da büyümek",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Kozmetik Üreticileri ve Araştırmacıları Derneği (KÜAD) Başkanı Fuat Arslan, sektörün yıllık yaklaşık 2 milyar dolar olan ihracatını artırmak için Uzak Doğu ve Güney Amerika gibi uzak pazarlara odaklandıklarını belirtti.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Kayseri Şeker 2025-2026 kampanya döneminde 507 bin ton şeker üretti",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Kayseri Pancar Ekicileri Kooperatifi Yönetim Kurulu Başkanı Hüseyin Akay, kooperatife bağlı Kayseri Şeker'in, tamamlanan 2025-2026 kampanya döneminde 3 milyon 401 bin ton pancar teslim aldığını ve 507 bin ton şeker ürettiğini söyledi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "İTO Başkanı Avdagiç 2026'yı değerlendirdi, 2027'ye ilişkin öngörülerini paylaştı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "İstanbul Ticaret Odası (İTO) Başkanı Şekip Avdagiç, \"Reel sektör olarak 2027 için temel beklentimiz hem kur hem de finansman cephesinde ortaya konulan fedakarlığın enflasyonda daha belirgin bir düşüş getirmesi. dedi.",
+      "ilgili_hisseler": [
+        "ODAS"
+      ]
+    },
+    {
+      "baslik": "AJet'ten yurt dışı uçuşlarda indirimli bilet kampanyası",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "AJet, yurt dışı uçuşlarda geçerli indirimli bilet kampanyası başlattığını duyurdu.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "TOBB Başkanı Hisarcıklıoğlu'ndan \"MATCH Yasası\"nı eleştiren von der Leyen'e \"Made in EU\" tepkisi",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "TOBB Başkanı Rifat Hisarcıklıoğlu, ABD Kongresi'nin kabul ettiği \"MATCH Yasası\"nı \"ortaklık ruhunu zedelediği\" gerekçesiyle eleştiren Avrupa Birliği (AB) Komisyonu Başkanı Ursula von der Leyen'e \"Made in Europe\" düzenlemesi üzerinden tepki gösterdi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Türkiye ile Birleşik Krallık arasındaki STA'da elektrikli araç ve pil kuralları güncellendi",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Ticaret Bakanlığı, Türkiye ile Birleşik Krallık arasındaki Serbest Ticaret Anlaşması (STA) kapsamında, elektrikli araçlar ve pillere ilişkin menşe kurallarında esneklik sağlayan Ortak Komite kararının Ankara'da imzalandığını bildirdi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Pegasus 9 ayda 33,4 milyon yolcu taşıyarak gelirini 2,8 milyar avroya çıkardı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Pegasus Hava Yolları Üst Yöneticisi Öztürk, yılın 9 ayında yolcu sayısını 33,4 milyona, toplam gelirleri ise yüzde 8 artışla 2,8 milyar avroya çıkardıklarını belirterek, 2027'de yeni hatlar ve kapasite artışıyla büyümeyi hedeflediklerini söyledi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Arnavutluk'ta Türk yatırımcılar için enerji, lojistik ve turizm öne çıkıyor",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "DEİK Türkiye-Arnavutluk İş Konseyi Başkanı Kısakürek, Arnavutluk'un Avrupa pazarına yakınlığı, stratejik konumu ve genç iş gücüyle yatırımcılar için önemli fırsatlar sunduğunu söyledi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Yükselen akaryakıt fiyatları AB'de elektrikli otomobil talebini destekledi",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "AB'de yılın ilk 11 ayında yaklaşık 2,52 milyon tam elektrikli otomobil satıldı ve bu araçların pazar payı bir yıl içinde yüzde 16,9'dan yüzde 24,2'ye yükseldi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "AB, Rus LNG'sine alternatif ararken Moskova yeni pazarlara yöneliyor",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Avrupa Birliği'nin (AB) 1 Ocak 2027'de Rusya'dan sıvılaştırılmış doğal gaz (LNG) ithalatını tamamen durdurmasıyla ABD'nin Avrupa pazarındaki ağırlığının artması, Rusya'nın LNG ihracatında ise Asya pazarlarına yönelmesi bekleniyor.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Küresel piyasalarda yüksek faiz dönemi dengeleri değiştiriyor",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "ABD'de yüzde 2,2'nin üzerine çıkarak son 20 yılın zirvesini gören 10 yıllık reel faizler \"ucuz para\" dönemini kapatırken, tahviller yeniden hisse senetleriyle rekabet edebilecek düzeye geldi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Türkiye'den yılbaşı için 15 milyon dolarlık çiçek ihracatı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Türkiye'den Noel ve yılbaşı için 70'ten fazla ülkeye 15 milyon dolarlık kesme çiçek ihracatı yapıldı.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "TÜİK, Türkiye Gençlik Endeksi verilerini ilk kez açıkladı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Türkiye'de 15-24 yaş grubu nüfusun toplam nüfus içindeki oranı 2020 yılında yüzde 15,4 iken 2025'te yüzde 14,8 olarak hesaplandı.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "DEİK Başkanı Olpak: Made in Europe yaklaşımı Türkiye'yi de kapsamalı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "DEİK Başkanı Olpak, Made in Europe yaklaşımının Türkiye'yi de kapsayan bir işbirliği modeliyle ilerlemesini tercih ettiklerini belirterek, Türkiye'nin dışarıda bırakılması halinde Made in Türkiye yaklaşımının doğal olduğunu söyledi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "AJet, fabrika çıkışlı 4 uçağı daha filosuna kattı",
+      "kaynak": "AA Ekonomi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Fabrika çıkışlı uçaklarla filosunu gençleştirmeye ve büyütmeye devam eden AJet, biri Airbus A321neo, üçü Boeing 737-8 MAX olmak üzere 4 yeni uçağı daha filosuna dahil etti.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Avrupa'nın otomobil satış haritası belli oldu! Türkiye'de bin kişiye kaç araç düşüyor?",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Avrupa&#039;nın en büyük otomobil pazarları arasında 6&#039;ncı sırada yer alan Türkiye&#039;de, nüfus dikkate alındığında tablo tersine dönüyor. Bin kişiye düşen yeni otomobil satışında 32 ülke arasında yalnızca iki ülkeyi geride bırakan Türkiye&#039;nin Avrupa ortalamasını yakalayabilmesi için sat",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Rusya'dan Google'a aynı gerekçeyle bir para cezası daha",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Rusya&#039;da yasaklı içerikleri kaldırmadığı gerekçesiyle ABD&#039;li teknoloji devi Google&#039;a bir kez daha para cezası verildi. Moskova&#039;daki mahkeme, iki ayrı dava kapsamında şirketin 7,6 milyon ruble ödemesine hükmetti. Aralık ayının başında da aynı gerekçeyle ceza alan Google&#039;a uyg",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "TFF'de seçim tarihi belli oldu! Hacıosmanoğlu'ndan sert açıklamalar",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Türkiye Futbol Federasyonu (TFF) Başkanı İbrahim Hacıosmanoğlu, olağanüstü yönetim kurulu toplantısının ardından seçim takvimini açıkladı. Genel kurulun 19 Haziran&#039;da Ankara&#039;da gerçekleştirileceğini duyuran Hacıosmanoğlu, yönetimin düşürülmek istendiğini öne sürerek, &quot;Onların peşinden",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "TCMB açıkladı! Reel sektörün döviz açığı 208 milyar dolara geriledi",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB), reel sektörün ekim ayına ilişkin döviz varlık ve yükümlülüklerini açıkladı. Şirketlerin net döviz açığı bir ayda 2 milyar 227 milyon dolar azalarak 208 milyar 52 milyon dolara geriledi. Döviz varlıklarındaki artışta mevduatlar öne çıkarken, reel sektörün kıs",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Kış güneşi arayan 5.5 milyon İngiliz bavullarını hazırladı: Türkiye de listede",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "İngiliz Seyahat Acenteleri Birliği (ABTA), Noel ve yılbaşı tatili döneminde İngiltere&#039;den yaklaşık 5,5 milyon kişinin yurt dışına seyahat etmesini bekliyor. Kış tatilini sıcak destinasyonlarda geçirmek isteyen İngilizlerin ilgi gösterdiği ülkeler arasında Türkiye de bulunuyor.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Doğal gaz yeterince ısıtmıyor mu? Bakan Bayraktar'dan kalite iddialarına yanıt",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Türkiye&#039;de kullanılan doğal gazın kalitesinin düşük olduğu ve yeterli ısıtma sağlamadığı yönündeki iddialara Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar&#039;dan yanıt geldi. Bayraktar, BOTAŞ sistemine giren gazın belirli standartlara tabi olduğunu vurguladı.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Dört günlük çalışma haftasını deneyen şirketlerin yüzde 90'ı eski düzene dönmedi",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Boston College&#039;da yürütülen araştırmalar, haftalık çalışma süresini azaltan şirketlerin önemli bölümünün yeni modeli sürdürdüğünü ortaya koydu. Bun göre dört günlük çalışma haftasını deneyen ve en az bir yıllık takip kapsamında değerlendirilen şirketlerin yaklaşık yüzde 90&#039;ı söz konusu uyg",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Kariyerini yapay zekaya taşımak isteyenlere 200 bin dolara kadar destek",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Yapay zekâ güvenliği alanında faaliyet gösteren BlueDot Impact, kariyer değiştirmek isteyen profesyonellere yönelik hibe programıyla dikkat çekiyor. Hibe programları için 21 milyon dolarlık kaynak sağlanan kuruluş, bireysel başvurularda 200 bin dolara kadar finansman desteği sunuyor.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Bakan Ersoy açıkladı: İşte 2027'nin turizm rotası...",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya’da düzenlenen Türk Hava Yolları Yönetim Zirvesi 2027’de Türk turizminin yeni dönem hedeflerini açıkladı. İstanbul üzerinden dünyanın farklı noktalarına seyahat eden milyonlarca transit yolcuyu Türk turizmine kazandırmayı hedeflediklerini belirten Er",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Son 25 yılın en bereketli sezonu: Türkiye palamuta doydu",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Karadeniz, Marmara ve Çanakkale Boğazı&#039;nda yaşanan palamut bolluğu hem tezgahlara hem de sofralara yansıdı. Son 25 yılın en bereketli sezonlarından birini geride bıraktıklarını belirten Balıkçı Kenan Balcı, palamudun üç yıl önceki fiyatlarla tüketiciye ulaştığını söyledi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "TEB sendikasyon kredisini 500 milyon dolara yükseltti",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Türk Ekonomi Bankası (TEB), sürdürülebilirlik temalı sendikasyon kredisini International Finance Corporation (IFC)’nin 60 milyon avro tutarındaki katılımı ile 500 milyon dolara yükseltti.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Kartlı harcamalarda 3 trilyon lira aşıldı: Her 100 liranın 85'i kredi kartından",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Bankalararası Kart Merkezi (BKM) verilerine göre, kasım ayında kartlı ödemelerin toplam tutarı geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı. İnternetten yapılan kartlı ödemeler yüzde 39 artışla 990,6 milyar liraya, temassız ödemeler ise yüzde 37 artışla 993,9 mily",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "ABD'nin Çin hamlesi teknoloji devlerini vurdu! Satış dalgası üç kıtaya yayıldı",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "ABD Kongresi&#039;nin Çin&#039;e yönelik çip ihracatı kısıtlamalarını sıkılaştıran yasa paketini onaylaması, küresel piyasalarda teknoloji hisselerini vurdu. Nvidia ve AMD başta olmak üzere çip devlerinin hisselerinde sert kayıplar yaşanırken, satış dalgası Avrupa ve Asya&#039;ya da yayıldı. Trump&#",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "İstanbul'da yağışlar yüzde 136 arttı: Barajlarda son 10 yılın zirvesi görüldü",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "İstanbul&#039;da kasım ayında yağış miktarı geçen yılın aynı dönemine göre yüzde 136 artarken, barajlardaki doluluk oranı yüzde 77&#039;ye ulaştı. Son 10 yılın aynı dönemine ait en yüksek seviyenin kaydedildiğini belirten Prof. Dr. Hüseyin Toros, barajların tamamen dolması halinde bile kentin bir yı",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Bakan Uraloğlu açıkladı: Antalya'da 10 dakikalık yol 1 dakikaya indi",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Antalya&#039;da Uncalı, Duraliler ve Kocayatak kavşaklarının hizmete açıldığını duyurdu. Yeni kavşaklarla zaman ve akaryakıttan yıllık toplam 1 milyar 880 milyon lira tasarruf sağlanacağını belirten Uraloğlu, günlük 90 bin aracın kullandığı güzergahta",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Bursa'da sanayicilerin yol tepkisi",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Bursa&#039;nın önemli üretim merkezlerinden Hasanağa Organize Sanayi Bölgesi&#039;nde (HOSAB) yıllardır çözülemeyen ulaşım sorunu, sanayicileri, işçileri ve lojistikçileri ortak açıklama yapmaya yöneltti. Bölgeye günlük 250-300 lojistik aracının giriş çıkış yaptığı, ulaşım sorunu nedeniyle sevkiyatl",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Asgari ücret bugün belli olabilir: Kritik toplantıda gözler o saate çevrildi",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Milyonlarca çalışanın merakla beklediği 2027 yılı asgari ücretinde gözler bugün saat 16.30&#039;da yapılacak üçüncü toplantıya çevrildi. İşçi tarafının katılmayacağı toplantının ardından yeni asgari ücretin kamuoyuna açıklanması bekleniyor.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Bakan Kacır'dan sanayicilere 2027 mesajı: Finansman kolaylığı ve istihdam desteği geliyor",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2027 yılında sanayicilerin finansmana erişimini kolaylaştıracak ve istihdam maliyetlerini devlet katkılarıyla hafifletecek adımlar atacaklarını açıkladı. Organize sanayi bölgeleri, endüstri bölgeleri ve sanayi sitesi projelerine 53 milyar lira kaynak ay",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Ceyhan Belediye Başkanı Sevil Aydar Yıldız oldu",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Adana&#039;da görevden uzaklaştırılan Kadir Aydar&#039;ın Ceyhan Belediye Başkanlığından istifasının ardından yapılan seçimde Sevil Aydar Yıldız belediye başkanı seçildi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Hisarcıklıoğlu'ndan von der Leyen'e 'Made in EU' tepkisi: Türkiye için de aynı hassasiyeti bekliyoruz",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "TOBB Başkanı Rifat Hisarcıklıoğlu, ABD Kongresi&#039;nin kabul ettiği MATCH Yasası&#039;nı transatlantik ortaklığın ruhuna aykırı olduğu gerekçesiyle eleştiren Avrupa Birliği Komisyonu Başkanı Ursula von der Leyen&#039;e tepki gösterdi. AB&#039;nin &quot;Made in EU&quot; düzenlemesinde Türkiye&#039;",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Rüzgar ve güneş enerjisinde kurulu güç 45 bin megavatı aştı",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "Türkiye&#039;nin rüzgar ve güneş enerjisindeki toplam kurulu gücü kasım sonu itibarıyla 45 bin 611 megavata ulaşırken, iki kaynağın toplam kurulu güçteki payı yüzde 35,4&#039;e yükseldi. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2040 yılında bu kapasiteyi 175 bin megavata çıkarmayı hedef",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Cem Küçük ve Tahir Sarıkaya tahliye edildi",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "&quot;Halkı yanıltıcı bilgiyi alenen yaymak&quot; suçlamasıyla 5 yıl 3 aya kadar hapis istemiyle yargılanan gazeteciler Cem Küçük ve Tahir Sarıkaya, 4,5 aylık tutukluluğun ardından ilk kez hakim karşısına çıktı. Mahkeme, iki gazetecinin de tahliyesine karar verdi.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "Kademeli emeklilik için kanun teklifi Meclis'e sunuldu",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "CHP Niğde Milletvekili Ömer Fethi Gürer, kademeli emeklilik düzenlemesine ilişkin hazırladığı kanun teklifini TBMM Başkanlığına sunduğunu açıkladı. Gürer, emeklilik şartlarındaki eşitsizliklerin giderilmesi ve prim günü kaynaklı mağduriyetlerin ortadan kaldırılması gerektiğini belirtti.",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "AJet'ten 11 Euro'dan başlayan yurt dışı bilet kampanyası",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "AJet, yurt dışı uçuşlarını kapsayan indirimli bilet kampanyasının detaylarını açıkladı. Türkiye çıkışlı ve varışlı direkt uçuşlarda 115 bin koltuk, vergiler hariç 11 Euro&#039;dan başlayan fiyatlarla satışa sunuldu. 52 destinasyonu kapsayan kampanya, 8 Şubat-13 Mayıs 2027 tarihleri arasındaki uçuşla",
+      "ilgili_hisseler": []
+    },
+    {
+      "baslik": "ABD'de yapay zeka yatırımları inşaat sektörünü hareketlendirdi",
+      "kaynak": "Dünya Gazetesi",
+      "tarih": "Tue, 22 Dec 2026",
+      "ozet": "ABD&#039;de yapay zeka teknolojilerinin yaygınlaşmasıyla artan işlem gücü ihtiyacı, veri merkezi inşaatlarına yapılan harcamaları rekor seviyeye taşıdı. Yıllıklandırılmış harcama tutarı, verilerin tutulmaya başlandığı 2014&#039;ten bu yana ilk kez 100 milyar dolar sınırını aşarken, yatırımlardaki bü",
+      "ilgili_hisseler": []
+    }
+  ]
+}
