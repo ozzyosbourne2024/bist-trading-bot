@@ -1,0 +1,55 @@
+{
+  "tarih": "2026-12-25T12:59:34.026076",
+  "genisl": {
+    "yukselenler": 21,
+    "dusenler": 16,
+    "breadth_skoru": 33.9,
+    "adl_oran": 1.31,
+    "rsi_asiri_yuksel_sayi": 9,
+    "rsi_asiri_dusuk_sayi": 5,
+    "ust_20_gun_sayi": 3,
+    "agir_hisse_tasiyor": false,
+    "risk_katki": 20
+  },
+  "yabanci": {
+    "veri_var": true,
+    "net_pozisyon": null,
+    "trend": "NÖTR",
+    "risk_katki": 5,
+    "kaynak": "yfinance proxy (USDTRY + XU100)",
+    "usd_degisim_10g": 0.8,
+    "bist_degisim_10g": 1.74,
+    "usdtry_bist_kor": null
+  },
+  "makro": {
+    "risk_katki": 0,
+    "gorunum": "NÖTR",
+    "usdtry": 51.61119842529297,
+    "usdtry_aylik_pct": 1.61,
+    "tur_etf_degisim": -0.7,
+    "altin_degisim": -2.59,
+    "vix": 14.8
+  },
+  "rejim": {
+    "rejim": "🟢 SAĞLIKLI TREND",
+    "risk_skoru": 28,
+    "tavsiye": "Normal portföy işlemleri yapılabilir.",
+    "endeks": {
+      "son": 11078.66015625,
+      "ort20": 10917,
+      "ort50": 11167,
+      "rsi": 64.7,
+      "macd_histo": 58.0,
+      "ay1_pct": 1.2,
+      "ay3_pct": -9.7,
+      "ay6_pct": -21.5,
+      "bb_pozisyon": 78.5,
+      "ust_band": 11201,
+      "alt_band": 10632
+    },
+    "yorum": "LLM hatası: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+  },
+  "risk_skoru": 28,
+  "rejim_adi": "🟢 SAĞLIKLI TREND",
+  "tavsiye": "Normal portföy işlemleri yapılabilir."
+}
